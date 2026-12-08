@@ -5,8 +5,8 @@ Everything is saved in your project on the branch `claude/high-ticket-offer-disc
 ## Do these first (about 45 minutes)
 
 1. **Change the password you pasted in chat** (Google account settings). It's saved in the chat history.
-2. **Send Day 1's five emails** from BlakeCriscuolo52@gmail.com, between 8 and 10am: `outreach/overnight/first-emails.md`, emails 1–5. Open each email's "Check" links first. The research tools couldn't load program websites overnight, so you have to confirm each detail before it goes out.
-3. **Email the Tennessee State Soccer Association** about attending their annual meeting at MTSU. Registration reportedly closes **Dec 17**. The draft is at the bottom of `first-emails.md`.
+2. **Fill in the mailing address, then send Day 1's five emails** from BlakeCriscuolo52@gmail.com, between 8 and 10am: `outreach/overnight/first-emails.md`, emails 1–5. Every email ends with a `[MAILING ADDRESS: ...]` line; US anti-spam law requires a real postal address there (a P.O. box or a parent's business address, never your home). Decide it with a parent before the first send. Then open each email's "Check" links. The research tools couldn't load program websites overnight, so you have to confirm each detail before it goes out.
+3. **Email the Tennessee State Soccer Association** about attending their annual meeting, by Dec 10. Search results say registration closes **Dec 17**; confirm it on their site. The draft is at the bottom of `first-emails.md`.
 4. **Set up Instagram** (`marketing/instagram/README.md`). Use the green profile picture, then post the first 3 posts from `marketing/instagram-launch-plan.md`. Coaches will tap your profile when your emails land.
 5. **Message Cameron** for written OK to use their name, quote and app screenshots publicly. The site already shows the quote, so get this done.
 
@@ -14,7 +14,7 @@ Everything is saved in your project on the branch `claude/high-ticket-offer-disc
 
 | What | Where |
 |---|---|
-| **22 personal first emails + 4 Instagram DMs**, in send order (5 a day, about 6 weekdays) | `outreach/overnight/first-emails.md` |
+| **21 personal first emails + 3 Instagram DMs**, in send order (5 a day over 5 weekdays), plus 1 email and 1 DM on hold until those programs confirm a 2026–27 season. A second pass checked every email against its sources and fixed it (`email-review.md` lists what changed and why). | `outreach/overnight/first-emails.md` |
 | Verified contacts for your first 20 programs (12 published emails, each with a source link) | `outreach/overnight/contacts-existing.md` |
 | 25 new programs (Clarksville, Gallatin, Lebanon, Smyrna, Spring Hill, Franklin and more) | `prospects/new-prospects-2026-12.md` |
 | Contacts for the new programs, plus 6 more basketball leads | `prospects/new-prospects-contacts.md` |
@@ -38,6 +38,7 @@ Everything is saved in your project on the branch `claude/high-ticket-offer-disc
 ## Things I found that you should know
 - **Many "no website" programs have one now.** Gallatin SC, Mt. Juliet Bears, Blackman, Stewarts Creek, BRIGADE, Stones River and Donelson Hermitage all moved to their own domains. Their emails pitch highlight videos or an app instead of a new site.
 - **Not confirmed active for 2026:** Rockvale, Bordeaux Eagles, Clarksville Kings 7v7 and Smyrna. Check before contacting them.
+- **What the email review changed:** each email now has your mailing-address line, says "only with families' permission" wherever kids' video is mentioned, and avoids lines like "I've been working with programs in your town" that would suggest past clients you don't have. Out-of-date details were removed or turned into a "check first" note (the Tempo merger date, BRIGADE's 2025 tryout dates, Blackman's sign-ups, Franklin's camp). The openings vary, so no two emails read like the same template.
 - **Timing:** rec soccer and flag football registration is open right now. Basketball tryouts start in late January. Youth tackle football registration opens around Feb 1. Club soccer tryouts are in May. Pitch in that order.
 - **Your best line against TeamSnap and similar tools:** "Keep your registration where it is. Every button on my site points to it." Coaches don't want to switch systems.
 - **Business license:** under $3,000 a year you likely don't need one. From $3,000 you need a $15–$30 license from the Davidson County Clerk. Your second Founding client crosses that line. The email to ask the Clerk is in the setup checklist.
@@ -47,7 +48,7 @@ Everything is saved in your project on the branch `claude/high-ticket-offer-disc
 - **Hold off on a Google Business Profile.** Google wants businesses that meet customers in person. Details are in `marketing/google-business-profile.md`.
 
 ## Decisions for you
-1. **Mailing address in cold emails.** US anti-spam law (CAN-SPAM) expects commercial emails to include a physical mailing address and a way to opt out. Every draft has the opt-out line. For the address, the safe options are a P.O. box (about $5–$10 a month) or a parent's business address. Don't use your home address. Talk it over with a parent before you send a lot of emails.
+1. **Mailing address in cold emails (needed before the first send).** US anti-spam law (CAN-SPAM) requires commercial emails to include a physical mailing address and a way to opt out. Every draft has the opt-out line and a placeholder for the address. The safe options are a P.O. box (about $5–$10 a month) or a parent's business address. Don't use your home address.
 2. **Which payment setup** (with a parent): Stripe with the parent as owner is the simplest.
 3. **Own domain:** about $10–$20 a year for blakecriscuolo.com or similar. With it, your emails can link to a real site instead of a private Claude page.
 

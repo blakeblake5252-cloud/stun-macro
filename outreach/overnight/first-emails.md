@@ -1,16 +1,17 @@
-# First emails, ready to send (written overnight Dec 8)
+# First emails, ready to send (written overnight Dec 8, reviewed and corrected)
 
-Each email is personalized from `contacts-existing.md`. **None have been sent.** Send them from **BlakeCriscuolo52@gmail.com**.
+Each email is personalized from `contacts-existing.md`, `new-prospects-2026-12.md` and `new-prospects-contacts.md`. A separate review checked every email against those sources (`email-review.md`), and its fixes are already applied here. **None have been sent.** Send them from **BlakeCriscuolo52@gmail.com**.
+
+## Before you send anything
+**Fill in the mailing-address line** at the bottom of every email. US anti-spam law (CAN-SPAM) requires a physical mailing address in sales emails. Use a P.O. box or a parent's business address, never your home address, and decide it with a parent. Every draft already has the opt-out line.
 
 ## Before you send each one (2 minutes)
-1. **Open the source link** under the email and confirm the detail the email mentions is still true. The research tools couldn't open program sites tonight, only search results that quote them. If a detail turns out wrong, rewrite that sentence or cut it. Never mention something you haven't seen yourself.
+1. **Open the source link** under the email and confirm the detail it mentions is still true. The research tools couldn't open program sites, only search results that quote them. If a detail turns out wrong, rewrite that sentence or cut it. Never mention something you haven't seen yourself.
 2. Check that the name and email address match the program's own page.
-3. If your portfolio site is public by then (shared link or your own domain), add the link under your name. If not, leave it out.
-4. Log it in `outreach/tracker.csv` with today's date. Follow-ups go out on day 3–4 and day 8–10 (templates are in `outreach-kit.md`, section 4).
+3. If your portfolio site is public by then (shared link or your own domain), add the link under your name.
+4. Log it in `outreach/tracker.csv` with today's date. Follow-ups go out on day 3–4 and day 8–10 (templates in `outreach-kit.md`, section 4).
 
-**Pace:** 5 a day, sent between 8 and 10am on a weekday. Day 1 = emails 1–5, Day 2 = 6–10, Day 3 = 11–12 plus the two DMs, Day 4 = 13–15 plus the Crossovers and Smyrna DMs, Day 5 = 16–20, Day 6 = 21–22.
-
-**Every email ends with an easy way to opt out.** Keep that line. See MORNING.md for one open question about adding a mailing address.
+**Pace:** 5 a day, sent between 8 and 10am on a weekday. Day 3 also includes the Tigers and Ducks DMs, and Day 5 the Crossovers DM. **On hold until you confirm a 2026–27 season:** #14 Rockvale and the Smyrna DM (both at the bottom).
 
 ---
 
@@ -22,9 +23,9 @@ Each email is personalized from `contacts-existing.md`. **None have been sent.**
 
 > Hi Gift,
 >
-> Congratulations on the merger with Hawks FC and the move into Nashville. That's a big step for the club.
+> I read the announcement about Tempo merging with Hawks FC and expanding into Nashville. That's a big step for the club.
 >
-> I'm Blake Criscuolo. I build websites, athlete apps and highlight videos for youth programs here in Nashville. Right now families can land on either tennesseetempofc.com or tntempoacademy.com, and I had an idea: one home for the merged club, where parents find academy age groups, tryouts and the senior teams in a couple of taps, plus short highlight clips for the senior side.
+> I'm Blake Criscuolo, a web and video designer here in Nashville. Right now families can land on either tennesseetempofc.com or tntempoacademy.com, and it got me thinking: one home for the combined club, where parents find academy age groups, tryouts and the senior teams in a couple of taps, plus short highlight clips for the senior side, made with the players' permission.
 >
 > I'd like to build you a free demo so you can see it before deciding anything. If you go ahead, delivery is about 4 days.
 >
@@ -32,8 +33,9 @@ Each email is personalized from `contacts-existing.md`. **None have been sent.**
 >
 > Blake Criscuolo
 > BlakeCriscuolo52@gmail.com
+> [MAILING ADDRESS: a P.O. box or a parent's business address. Never your home address. Fill this in before sending.]
 
-Check: [merger post](https://www.tennesseetempofc.com/post/tennessee-tempo-fc-academy-announces-merger-with-hawks-football-club-and-expansion-into-nashville) · [tntempoacademy.com/contact-us](https://www.tntempoacademy.com/contact-us) (confirm both sites are still live and separate)
+Check: [merger post](https://www.tennesseetempofc.com/post/tennessee-tempo-fc-academy-announces-merger-with-hawks-football-club-and-expansion-into-nashville) · [tntempoacademy.com/contact-us](https://www.tntempoacademy.com/contact-us) (confirm both sites are still live and separate). The merger was announced in Jan 2026; it was an expansion into Nashville, not a move.
 
 ### 2. One Goal Sports
 **To:** admin@onegoalsports.net
@@ -41,16 +43,17 @@ Check: [merger post](https://www.tennesseetempofc.com/post/tennessee-tempo-fc-ac
 
 > Hi there,
 >
-> I'm Blake Criscuolo. I build websites, athlete apps and highlight videos for youth programs in the Nashville area.
+> I was on onegoalsports.net and noticed the fall soccer registration notice doesn't say which year it's for, which can leave parents unsure whether it's current.
 >
-> I was on onegoalsports.net and noticed the fall soccer registration notice doesn't say which year it's for, which can leave parents unsure whether it's current. I had an idea: a clean home page that shows the current season, dates and a one-tap registration button, working with the registration system you already use.
+> I'm Blake Criscuolo. I build websites, athlete apps and highlight videos for youth programs in the Nashville area. Here's what I pictured: a clean home page that shows the current season, dates and a one-tap registration button, working with the registration system you already use.
 >
 > I'd be glad to build a free demo so you can see it before anything else. If you like it, delivery is about 4 days.
 >
-> Would you like me to put it together? If the timing's wrong, just let me know and I won't follow up.
+> Want me to put it together? If the timing's wrong, just let me know and I won't follow up.
 >
 > Blake Criscuolo
 > BlakeCriscuolo52@gmail.com
+> [MAILING ADDRESS: a P.O. box or a parent's business address. Never your home address. Fill this in before sending.]
 
 Check: [onegoalsports site](https://clubs.bluesombrero.com/onegoalsports) (confirm the registration text still has no year) · [Facebook](https://www.facebook.com/OneGoalSportsTN/) (confirm the email)
 
@@ -60,16 +63,17 @@ Check: [onegoalsports site](https://clubs.bluesombrero.com/onegoalsports) (confi
 
 > Hi Coach Goers,
 >
-> Congrats on launching brigadebasketball.com. I'm Blake Criscuolo, and I build websites, athlete apps and highlight videos for youth basketball programs here in Middle Tennessee.
+> While looking at brigadebasketball.com, I noticed the tryouts section still mentions January/February 2025.
 >
-> While looking at the new site I noticed the tryouts section still mentions January/February 2025. I had an idea: a refreshed tryouts page for the coming season, plus player pages with film that college coaches can scan quickly.
+> I'm Blake Criscuolo, and I build websites, athlete apps and highlight videos for youth basketball programs here in Middle Tennessee. What I'd suggest: a refreshed tryouts page for the coming season, plus player pages with film that college coaches can scan quickly, built only with families' permission.
 >
-> I'd like to build a free demo of it so you can see it before deciding anything. Delivery is about 4 days if you go ahead.
+> I'd like to build a free demo so you can see it before deciding anything. Delivery is about 4 days if you go ahead.
 >
-> Would that be helpful? If not, no problem. Just tell me and I won't follow up.
+> Worth a look? If not, no problem. Just tell me and I won't follow up.
 >
 > Blake Criscuolo
 > BlakeCriscuolo52@gmail.com
+> [MAILING ADDRESS: a P.O. box or a parent's business address. Never your home address. Fill this in before sending.]
 
 Check: [brigadebasketball.com](https://www.brigadebasketball.com/) (**if they've already updated the tryout dates, cut that sentence** and lead with the player pages) · [Facebook](https://www.facebook.com/brigadebasketball/) (confirm the email)
 
@@ -79,16 +83,17 @@ Check: [brigadebasketball.com](https://www.brigadebasketball.com/) (**if they've
 
 > Hi Darryl,
 >
-> I'm Blake Criscuolo. I build websites, athlete apps and highlight videos for youth football programs in the Nashville area.
+> I was looking at the Warriors online and saw that families can find you at dhwarriors.org, on TeamPass and on Blue Sombrero, with a few different contact emails.
 >
-> I was looking at the Warriors online and saw that families can find you at dhwarriors.org, on TeamPass and on Blue Sombrero, with a few different contact emails. I had an idea: one home base where registration, schedules, cheer and contact info all live, linking to whichever registration system you want to keep. A season highlight video could go right on the home page.
+> I'm Blake Criscuolo, a web and video designer here in Nashville, and it gave me an idea: one home base where registration, schedules, cheer and contact info all live, linking to whichever registration system you want to keep. A season highlight video, made only with families' permission, could go right on the home page.
 >
 > I'd be glad to build a free demo so you can see it first. If you like it, delivery is about 4 days.
 >
-> Would you like me to put it together? If it's not a fit, just reply and I won't follow up.
+> Want me to put it together? If it's not a fit, just reply and I won't follow up.
 >
 > Blake Criscuolo
 > BlakeCriscuolo52@gmail.com
+> [MAILING ADDRESS: a P.O. box or a parent's business address. Never your home address. Fill this in before sending.]
 
 Check: [dhwarriors.org/about](https://www.dhwarriors.org/about) (confirm the email, and that TeamPass/Blue Sombrero pages still exist)
 
@@ -98,16 +103,17 @@ Check: [dhwarriors.org/about](https://www.dhwarriors.org/about) (confirm the ema
 
 > Hi Tommy,
 >
-> I'm Blake Criscuolo. I build websites, athlete apps and highlight videos for youth soccer clubs in Middle Tennessee.
+> I saw Stones River is promoting spring 2027 rec registration, so this seemed like a good time to reach out.
 >
-> I saw that spring 2027 rec registration is underway. I had an idea for this time of year: a home page where rec sign-up, select tryouts and TOPSoccer are each one tap away on a phone, since that's where most parents will be looking.
+> I'm Blake Criscuolo. I build websites, athlete apps and highlight videos, and I'm focusing on youth soccer clubs in Middle Tennessee. Here's what I pictured for registration season: a home page where rec sign-up, select tryouts and TOPSoccer are each one tap away on a phone, since that's where a lot of parents check.
 >
 > I'd like to build a free demo so you can see the new look first. If you go ahead, delivery is about 4 days.
 >
-> Would that be useful? If not, just let me know and I won't follow up.
+> Would a demo be useful? If not, just let me know and I won't follow up.
 >
 > Blake Criscuolo
 > BlakeCriscuolo52@gmail.com
+> [MAILING ADDRESS: a P.O. box or a parent's business address. Never your home address. Fill this in before sending.]
 
 Check: [stonesriverfc.org/about](https://stonesriverfc.org/about) (confirm Tommy's role and the email) · [Facebook](https://www.facebook.com/stonesriverfc/) (confirm spring registration is open; if not, change it to "before spring registration")
 
@@ -121,9 +127,9 @@ Check: [stonesriverfc.org/about](https://stonesriverfc.org/about) (confirm Tommy
 
 > Hi Coach,
 >
-> I'm Blake Criscuolo. I build websites and highlight videos for youth football programs around Nashville.
+> I saw that 2027 registration opens in the spring, and that Civitan runs tackle, cheer, flag and an all-girls flag league.
 >
-> I saw that 2027 registration opens in the spring, and that Civitan runs tackle, cheer, flag and an all-girls flag league. I had an idea: before sign-ups open, one simple site where families can find every program, its ages and the registration link without hunting across Facebook pages.
+> I'm Blake Criscuolo, a web and video designer here in Nashville, focusing on youth sports programs. Before sign-ups open, I pictured one simple site where families find every program, its ages and the registration link, all in one place.
 >
 > I'd be glad to build a free demo so you can see it first, with no commitment. If you like it, delivery is about 4 days.
 >
@@ -131,6 +137,7 @@ Check: [stonesriverfc.org/about](https://stonesriverfc.org/about) (confirm Tommy
 >
 > Blake Criscuolo
 > BlakeCriscuolo52@gmail.com
+> [MAILING ADDRESS: a P.O. box or a parent's business address. Never your home address. Fill this in before sending.]
 
 Check: [tackle page](https://clubs.bluesombrero.com/Default.aspx?tabid=927383) · [girls flag](https://clubs.bluesombrero.com/Default.aspx?tabid=1453971) · [Facebook](https://www.facebook.com/CivitanTitans/) (confirm the email). It's a volunteer club, so lead with the Founding price if they ask about cost.
 
@@ -140,16 +147,17 @@ Check: [tackle page](https://clubs.bluesombrero.com/Default.aspx?tabid=927383) �
 
 > Hi there,
 >
-> I'm Blake Criscuolo. I build websites, athlete apps and highlight videos for youth basketball programs here in Nashville.
+> I was looking at handlesxbuckets.com and noticed the email address uses a different name, handlesandbuckets.org.
 >
-> I was looking at handlesxbuckets.com and noticed your email is on a different name, handlesandbuckets.org. That could make you a little harder to find for parents searching for you. I had an idea: tie the brand together in one place, and give the Midnight 1K Club and the 3-on-3 league their own short highlight clips families can share.
+> I'm Blake Criscuolo. I build websites, athlete apps and highlight videos for youth basketball programs here in Nashville. My idea: bring the brand together in one place, and give the Midnight 1K Club and the 3-on-3 league their own short highlight clips families can share (only with families' permission).
 >
 > I'd like to build a free demo so you can see it first. Delivery is about 4 days if you go ahead.
 >
-> Would that be helpful? If not, just let me know and I won't follow up.
+> Worth a look? If not, just let me know and I won't follow up.
 >
 > Blake Criscuolo
 > BlakeCriscuolo52@gmail.com
+> [MAILING ADDRESS: a P.O. box or a parent's business address. Never your home address. Fill this in before sending.]
 
 Check: [handlesxbuckets.com/training](https://www.handlesxbuckets.com/training) (confirm the email domain is still different) · [handlesxbuckets.com](https://www.handlesxbuckets.com/) (confirm Midnight 1K Club and the 3-on-3 league)
 
@@ -159,16 +167,17 @@ Check: [handlesxbuckets.com/training](https://www.handlesxbuckets.com/training) 
 
 > Hi Coach James,
 >
-> I'm Blake Criscuolo. I make websites and highlight videos for youth soccer coaches and clubs around Nashville.
+> I saw that you coach one-on-one, from 18 months old all the way up, and that range is a great thing to show parents.
 >
-> I saw that you coach one-on-one, from 18 months old all the way up, which is a wide range to show off. I had an idea: short training clips that show what a session with you looks like (only with families' permission), plus a simple booking page so parents can go from watching to signing up in one tap.
+> I'm Blake Criscuolo. I make websites and highlight videos, focusing on youth soccer coaches and clubs around Nashville. What I pictured: short training clips that show what a session with you looks like (only with families' permission), plus a simple booking page so parents can go from watching to signing up in one tap.
 >
 > I'd be glad to build a free demo so you can see it first. If you like it, delivery is about 4 days.
 >
-> Would you like me to put it together? If not, just say so and I won't follow up.
+> Want me to put it together? If not, just say so and I won't follow up.
 >
 > Blake Criscuolo
 > BlakeCriscuolo52@gmail.com
+> [MAILING ADDRESS: a P.O. box or a parent's business address. Never your home address. Fill this in before sending.]
 
 Check: [contact page](https://mountjulietsoccerclub.com/contact/) · [site](https://mountjulietsoccerclub.com/). This is a small solo business, so the Founding price fits best.
 
@@ -178,9 +187,9 @@ Check: [contact page](https://mountjulietsoccerclub.com/contact/) · [site](http
 
 > Hi Lance,
 >
-> I'm Blake Criscuolo. I build websites, athlete apps and highlight videos for youth basketball programs in Middle Tennessee.
+> STARS runs both a South Hub and a North Hub, which got me thinking about how families keep up with everything.
 >
-> With STARS running both a South Hub and a North Hub, I had an idea: one athlete app where every family gets their team's schedule, announcements and progress in one place, plus highlight reels players can use for recruiting.
+> I'm Blake Criscuolo, and I build websites, athlete apps and highlight videos for youth basketball programs in Middle Tennessee. My idea: one athlete app where every family gets their team's schedule, announcements and progress in one place, plus highlight reels players can use for recruiting, made only with families' permission.
 >
 > I'd like to build a free demo so you can see it before deciding anything. If you go ahead, delivery is about 4 days.
 >
@@ -188,6 +197,7 @@ Check: [contact page](https://mountjulietsoccerclub.com/contact/) · [site](http
 >
 > Blake Criscuolo
 > BlakeCriscuolo52@gmail.com
+> [MAILING ADDRESS: a P.O. box or a parent's business address. Never your home address. Fill this in before sending.]
 
 Check: [Williamson Herald](https://www.williamsonherald.com/sports/stars-basketball-club-to-host-5th-annual-fundraising-dinner/article_baef1217-3871-4520-9106-e31cbd0c693b.html) (email source) · Look at starsbasketballclub.com first. If they already have an app, pitch highlight reels only.
 
@@ -197,9 +207,9 @@ Check: [Williamson Herald](https://www.williamsonherald.com/sports/stars-basketb
 
 > Hi George,
 >
-> I'm Blake Criscuolo. I build websites, athlete apps and highlight videos for youth basketball programs in Middle Tennessee.
+> I came across ARG Academy in Murfreesboro and wanted to reach out.
 >
-> I saw a post sending families to register for the pre-tryout open gym under the "Upcoming Events tab on the left side" of your site. I had an idea: a home page where tryouts, open gyms and academy sign-ups are one tap away, especially on a phone, plus highlight clips from the academy.
+> I'm Blake Criscuolo, a web and video designer here in Nashville, focusing on youth basketball programs. Here's what I pictured: one home page where tryouts, open gyms and academy sign-ups are each one tap away on a phone, plus highlight clips from academy sessions, made only with families' permission.
 >
 > I'd be glad to build a free demo so you can see it first. Delivery is about 4 days if you like it.
 >
@@ -207,8 +217,9 @@ Check: [Williamson Herald](https://www.williamsonherald.com/sports/stars-basketb
 >
 > Blake Criscuolo
 > BlakeCriscuolo52@gmail.com
+> [MAILING ADDRESS: a P.O. box or a parent's business address. Never your home address. Fill this in before sending.]
 
-Check: [WGNS article](https://www.wgnsradio.com/article/9827/above-the-rim-gym-in-murfreesboro---basketball-academy-for-children-and-teens) (email source) · Open abovetherimgym.com on your phone first and confirm the program is still running.
+Check: [WGNS article](https://www.wgnsradio.com/article/9827/above-the-rim-gym-in-murfreesboro---basketball-academy-for-children-and-teens) (email source) · Open abovetherimgym.com on your phone first and confirm the program is still running. If the site or Facebook shows a current 2027 tryout or open gym, open with that instead of "I came across".
 
 ---
 
@@ -220,16 +231,17 @@ Check: [WGNS article](https://www.wgnsradio.com/article/9827/above-the-rim-gym-i
 
 > Hi Swish Works team,
 >
-> I'm Blake Criscuolo. I make highlight videos, websites and athlete apps for youth basketball programs around Nashville.
+> A 10,000-square-foot gym with AI shot tracking is great video material.
 >
-> A 10,000-square-foot gym with AI shot tracking is great video material. I had an idea: short highlight and progress reels from training sessions and events like your TMB 3rd–8th grade event, made for your socials (only with families' permission), so parents can see what training at Swish Works looks like.
+> I'm Blake Criscuolo. I make highlight videos, websites and athlete apps, focusing on youth basketball programs around Nashville. What I'd suggest: short highlight and progress reels from training sessions and events at the facility, made for your socials (only with families' permission), so parents can see what training at Swish Works looks like.
 >
 > I'd be glad to make a free sample so you can see the style first. Would that be useful? If not, just say so and I won't follow up.
 >
 > Blake Criscuolo
 > BlakeCriscuolo52@gmail.com
+> [MAILING ADDRESS: a P.O. box or a parent's business address. Never your home address. Fill this in before sending.]
 
-Check: [connect page](https://www.swishworks.net/connectwithus) · [Main Street Media article](https://mainstreetmediatn.com/articles/hendersonvillestandard/swish-works-launches-10000-square-foot-basketball-training-facility-in-hendersonville/). A free sample video needs footage they send you, so don't promise a date until you have it.
+Check: [connect page](https://www.swishworks.net/connectwithus) · [Main Street Media article](https://mainstreetmediatn.com/articles/hendersonvillestandard/swish-works-launches-10000-square-foot-basketball-training-facility-in-hendersonville/). A free sample video needs footage they send you, so don't promise a date until you have it. The TMB event couldn't be confirmed as Swish Works' own, so the email doesn't mention it.
 
 ### 12. Tennessee United SC
 **To:** jonathanwayland@tnunitedsc.com
@@ -237,20 +249,17 @@ Check: [connect page](https://www.swishworks.net/connectwithus) · [Main Street 
 
 > Hi Jonathan,
 >
-> I'm Blake Criscuolo. I make highlight videos and athlete apps for youth soccer clubs in Middle Tennessee.
+> I was reading your tryouts page about the switch to the August-to-July age-group year.
 >
-> I was reading your 2026/27 tryouts page about the move to the August-to-July age-group year. I had an idea for the new season: short club highlight videos for tryouts and showcases, and an app where families get team schedules and announcements in one place.
+> I'm Blake Criscuolo. I make highlight videos and athlete apps, focusing on youth soccer clubs in Middle Tennessee. With 2027/28 tryouts ahead, it got me thinking: short club highlight videos for tryouts and showcases (made only with families' permission), and an app where families get team schedules and announcements in one place.
 >
 > I'd like to make a free sample so you can see the style first. Would that be useful? If the timing isn't right, just let me know and I won't follow up.
 >
 > Blake Criscuolo
 > BlakeCriscuolo52@gmail.com
+> [MAILING ADDRESS: a P.O. box or a parent's business address. Never your home address. Fill this in before sending.]
 
 Check: [tryouts page](https://tnunitedsc.com/players/tryouts/) · [leadership page](https://tnunitedsc.com/about-us/leadership/). Their site is solid, so don't pitch a redesign.
-
----
-
-## Day 4 (new prospects with a published email)
 
 ### 13. Clarksville Soccer Club
 **To:** cscacademydirector@gmail.com
@@ -258,9 +267,9 @@ Check: [tryouts page](https://tnunitedsc.com/players/tryouts/) · [leadership pa
 
 > Hi there,
 >
-> I'm Blake Criscuolo. I build websites, athlete apps and highlight videos for youth soccer clubs in Middle Tennessee.
+> I read about the club-maintained fields at the LifePoint Church complex, and how CSC parents and volunteers help make them possible. That's a great story for a club.
 >
-> I was reading about the fields at the LifePoint Church complex that CSC families and volunteers helped build and maintain, which is a great story for a club. I had an idea: a home page that tells that story and puts registration, tryouts and field status one tap away on a phone, working with the Blue Sombrero registration you already use.
+> I'm Blake Criscuolo. I build websites, athlete apps and highlight videos, focusing on youth soccer clubs in Middle Tennessee. Here's what I pictured: a home page that tells that story and puts registration, tryouts and field status one tap away on a phone, working with the Blue Sombrero registration you already use.
 >
 > I'd like to build a free demo so you can see it first. If you go ahead, delivery is about 4 days.
 >
@@ -268,27 +277,9 @@ Check: [tryouts page](https://tnunitedsc.com/players/tryouts/) · [leadership pa
 >
 > Blake Criscuolo
 > BlakeCriscuolo52@gmail.com
+> [MAILING ADDRESS: a P.O. box or a parent's business address. Never your home address. Fill this in before sending.]
 
-Check: [Fall '25 PDP packet](https://dt5602vnjxv0c.cloudfront.net/portals/2757/docs/fall%2025%20pdp%20welcome%20packet.pdf) (email source) · [ClarksvilleNow story](https://clarksvillenow.com/?p=211701) (fields detail) · [club site](https://clubs.bluesombrero.com/clarksvilletnsc). This address is the academy director's role email. If the club site lists a general or executive director email (Kean Barclay is Exec. Director), use that instead.
-
-### 14. Rockvale Youth Football & Cheer
-**To:** rockvaleyouthfc@gmail.com
-**Subject:** An idea for the Rockets before next season
-
-> Hi Rockets team,
->
-> I'm Blake Criscuolo. I build websites and highlight videos for youth football and cheer programs around Murfreesboro and Nashville.
->
-> I saw that the Rockets run a scholarship program so kids can play whatever their family's finances, which is something families should see right away. I had an idea: a home page where registration, cheer divisions, the scholarship and game days at Rockvale High are each one tap away, plus a season highlight video.
->
-> I'd be glad to build a free demo so you can see it first. If you like it, delivery is about 4 days.
->
-> Would you like me to put it together? If not, just tell me and I won't follow up.
->
-> Blake Criscuolo
-> BlakeCriscuolo52@gmail.com
-
-Check **first** that the program is running a 2026–27 season (its USA Football listing says "not enrolled"): [TeamSnap site](https://rockvaleyouthfootballandcheer.teamsnapsites.com) · [scholarship page](https://rockvaleyouthfootballandcheer.teamsnapsites.com/?p=206). If you can't confirm it's active, skip it.
+Check: [Fall '25 PDP packet](https://dt5602vnjxv0c.cloudfront.net/portals/2757/docs/fall%2025%20pdp%20welcome%20packet.pdf) (email source) · [ClarksvilleNow story](https://clarksvillenow.com/?p=211701) (fields detail) · [club site](https://clubs.bluesombrero.com/clarksvilletnsc). This address is the academy director's role email. If the club site lists a general or executive director email (Kean Barclay is Exec. Director), use that instead. If the club site still lists Kelley Guth as Academy Director, change the greeting to "Hi Kelley,".
 
 ### 15. Franklin Cowboys (Franklin Youth Football & Cheer)
 **To:** info@franklincowboys.org
@@ -296,20 +287,21 @@ Check **first** that the program is running a 2026–27 season (its USA Football
 
 > Hi there,
 >
-> I'm Blake Criscuolo. I make highlight videos, athlete apps and websites for youth football programs around Nashville and Franklin.
+> More than 55 years of Franklin Cowboys football is a lot of history to show off.
 >
-> More than 55 years of Franklin Cowboys football is a lot of history to show off. I had an idea: a season highlight video families can share, and short clips from camps like your June youth camp, to put on your site and socials (with families' permission).
+> I'm Blake Criscuolo, a web and video designer here in Nashville, focusing on youth sports programs. What I'd suggest: a season highlight video families can share, and short clips from camps like the youth camp you held in June, for your site and socials (with families' permission).
 >
 > I'd be glad to make a free sample so you can see the style first. Would that be useful? If the timing isn't right, just let me know and I won't follow up.
 >
 > Blake Criscuolo
 > BlakeCriscuolo52@gmail.com
+> [MAILING ADDRESS: a P.O. box or a parent's business address. Never your home address. Fill this in before sending.]
 
 Check: [City of Franklin page](https://www.franklintn.gov/government/departments-k-z/parks/athletics-sports/sports-programs) (email source) · [camp story](https://williamsonsource.com/franklin-cowboys-hosting-youth-football-camp). They have their own site, so don't pitch a redesign.
 
 ---
 
-## Day 5 (more new prospects with a published email)
+## Day 4
 
 ### 16. Gallatin Soccer Club
 **To:** gallatinsoccerclub@gmail.com (for the Rangers travel side: doso@gallatinsoccerclub.org)
@@ -317,16 +309,17 @@ Check: [City of Franklin page](https://www.franklintn.gov/government/departments
 
 > Hi there,
 >
-> I'm Blake Criscuolo. I make highlight videos, athlete apps and websites for youth soccer clubs in Middle Tennessee.
+> I read that Gallatin Soccer Club was the first club in Tennessee to earn the Tennessee Safe Stars Gold designation. That's something every parent comparing clubs should hear about.
 >
-> I read that Gallatin Soccer Club was the first club in Tennessee to earn the Tennessee Safe Stars Gold designation. That's something every parent comparing clubs should hear about. I had an idea: a short club video that shows it off, plus highlight clips for the Rangers ahead of tryouts (only with families' permission).
+> I'm Blake Criscuolo. I make highlight videos, athlete apps and websites, focusing on youth soccer clubs in Middle Tennessee. It got me thinking: a short club video that shows it off, plus highlight clips for the Rangers ahead of tryouts, all made only with families' permission.
 >
 > I'd be glad to make a free sample so you can see the style first. Would that be useful? If not, just let me know and I won't follow up.
 >
 > Blake Criscuolo
 > BlakeCriscuolo52@gmail.com
+> [MAILING ADDRESS: a P.O. box or a parent's business address. Never your home address. Fill this in before sending.]
 
-Check: [registration page](https://gallatinsoccerclub.org/registration) (email) · [Nashville Parent](https://nashvilleparent.com/gallatin-soccer-club-kudos/) (Safe Stars detail). They now have gallatinsoccerclub.org, so don't pitch a new site.
+Check: [registration page](https://gallatinsoccerclub.org/registration) (email) · [Nashville Parent](https://nashvilleparent.com/gallatin-soccer-club-kudos/) (Safe Stars detail). They now have gallatinsoccerclub.org, so don't pitch a new site. The Nashville Parent article is undated; check its date before leaning on "first club in Tennessee".
 
 ### 17. Mt. Juliet Youth Football & Cheer (Bears)
 **To:** info@mjyfc.org
@@ -334,16 +327,17 @@ Check: [registration page](https://gallatinsoccerclub.org/registration) (email) 
 
 > Hi there,
 >
-> I'm Blake Criscuolo. I make highlight videos, athlete apps and websites for youth football programs around Nashville and Mt. Juliet.
+> Your site invites families to be part of the Bears' "rich tradition and legacy."
 >
-> Your site invites families to be part of the Bears' "rich tradition and legacy," and a season highlight video is the fastest way to show that tradition to new families before next year's sign-ups. I had an idea: a season recap for football and cheer, sized for your site and Instagram (only with families' permission).
+> I'm Blake Criscuolo, a web and video designer here in Nashville, focusing on youth sports programs. A season highlight video is a great way to show that tradition to new families before next year's sign-ups, so here's my idea: a season recap for football and cheer, sized for your site and Instagram (only with families' permission).
 >
 > I'd be glad to make a free sample so you can see the style first. Would that be helpful? If not, just say so and I won't follow up.
 >
 > Blake Criscuolo
 > BlakeCriscuolo52@gmail.com
+> [MAILING ADDRESS: a P.O. box or a parent's business address. Never your home address. Fill this in before sending.]
 
-Check: [contact page](https://www.mjyfc.org/page/show/7164610-contact-us) · [site](https://mjyfc.sportngin.com/) (the tradition line). Use info@, not the "infor@" typo on the cheer page.
+Check: [contact page](https://www.mjyfc.org/page/show/7164610-contact-us) · [site](https://mjyfc.sportngin.com/) (the tradition line). Use info@, not the "infor@" typo on the cheer page. A 2026 "Bears Football Club" sign-up form mentions a new league; make sure mjyfc.org is still the program with the tradition line.
 
 ### 18. Blackman Youth Football and Cheerleading
 **To:** blackmanblazeyouthfb@gmail.com (or the form at blackmanyouthfootball.com/contact/)
@@ -351,16 +345,17 @@ Check: [contact page](https://www.mjyfc.org/page/show/7164610-contact-us) · [si
 
 > Hi there,
 >
-> I'm Blake Criscuolo. I make highlight videos, athlete apps and websites for youth football programs around Murfreesboro and Nashville.
+> Games at "The Inferno" are great material.
 >
-> Games at "The Inferno" are great material, and with 2026 sign-ups on your homepage, I had an idea: a short highlight reel from this season for your site and Instagram, to show new families what Blackman football and cheer feel like (only with families' permission).
+> I'm Blake Criscuolo. I make highlight videos, athlete apps and websites, focusing on youth football programs in Middle Tennessee. With 2027 sign-ups ahead, what I'd suggest is a short highlight reel from the 2026 season for your site and Instagram, to show new families what Blackman football and cheer feel like (only with families' permission).
 >
-> I'd be glad to make a free sample so you can see the style first. Would that be useful? If the timing's wrong, just let me know and I won't follow up.
+> I'd be glad to make a free sample so you can see the style first. Worth a look? If the timing's wrong, just let me know and I won't follow up.
 >
 > Blake Criscuolo
 > BlakeCriscuolo52@gmail.com
+> [MAILING ADDRESS: a P.O. box or a parent's business address. Never your home address. Fill this in before sending.]
 
-Check: [homepage](https://www.blackmanyouthfootball.com/) (email and 2026 sign-ups) · [old Blue Sombrero site](https://tshq.bluesombrero.com/blackmanyouthfa) ("The Inferno")
+Check: [homepage](https://www.blackmanyouthfootball.com/) (email and 2026 sign-ups) · [old Blue Sombrero site](https://tshq.bluesombrero.com/blackmanyouthfa) ("The Inferno"). Confirm the new site still calls the field "The Inferno".
 
 ### 19. Stewarts Creek Hawks Youth Football & Cheer
 **To:** contactus@stewartscreekyouthfootball.com
@@ -368,14 +363,15 @@ Check: [homepage](https://www.blackmanyouthfootball.com/) (email and 2026 sign-u
 
 > Hi there,
 >
-> I'm Blake Criscuolo. I make highlight videos, athlete apps and websites for youth football programs in Rutherford County and Nashville.
+> Your site covers tackle, 7v7, flag, cheer and a scholarship, so there's a lot going on for Hawks families.
 >
-> Your site covers tackle, 7v7, flag, cheer and a scholarship, which is a lot for a family to take in. I had an idea: a season highlight video for the home page, and an app where Hawks families get schedules and announcements in one place once the 2027 dates are set.
+> I'm Blake Criscuolo, a web and video designer here in Nashville, focusing on youth sports programs. Here's what I pictured: a season highlight video for the home page (made only with families' permission), and an app where families get schedules and announcements in one place once the 2027 dates are set.
 >
 > I'd be glad to build a free demo so you can see it first. If you like it, delivery is about 4 days. Would that help? If not, just reply and I won't follow up.
 >
 > Blake Criscuolo
 > BlakeCriscuolo52@gmail.com
+> [MAILING ADDRESS: a P.O. box or a parent's business address. Never your home address. Fill this in before sending.]
 
 Check: [contact page](https://stewartscreekyouthfootball.com/contact-us/) · open the site to confirm the program pages.
 
@@ -385,33 +381,39 @@ Check: [contact page](https://stewartscreekyouthfootball.com/contact-us/) · ope
 
 > Hi there,
 >
-> I'm Blake Criscuolo. I make highlight videos, athlete apps and websites for youth football programs in Middle Tennessee.
+> With tackle and cheer in the fall, 7v7 in the spring, and the Bugatti Football & Cheer Camp the club has hosted at Austin Peay, the Screaming Eagles have a lot to show off.
 >
-> With tackle and cheer in the fall, 7v7 in the spring, and your Bugatti Football & Cheer Camp at Austin Peay, there's a lot to show off. I had an idea: a season highlight reel and a short camp recap that families can share, made for your site and Instagram (only with families' permission).
+> I'm Blake Criscuolo. I make highlight videos, athlete apps and websites, focusing on youth football programs in Middle Tennessee. My idea: a season highlight reel and a recap of your next camp that families can share, made for your site and Instagram (only with families' permission).
 >
 > I'd be glad to make a free sample so you can see the style first. Would that be useful? If not, just let me know and I won't follow up.
 >
 > Blake Criscuolo
 > BlakeCriscuolo52@gmail.com
+> [MAILING ADDRESS: a P.O. box or a parent's business address. Never your home address. Fill this in before sending.]
 
-Check: [about page](https://www.cseyouthsports.com/page/show/3771529-about-us) (email) · [ClarksvilleNow](https://clarksvillenow.com/?p=459320) (camp). Confirm the camp still runs before mentioning it.
+Check: [about page](https://www.cseyouthsports.com/page/show/3771529-about-us) (email) · [ClarksvilleNow](https://clarksvillenow.com/?p=459320) (camp). Confirm the camp still runs before mentioning it. If you can confirm a 2027 camp, you can name it.
+
+---
+
+## Day 5
 
 ### 21. First Shot (1st Shot Basketball)
 **To:** info@firstshottn.org
 **Subject:** A video idea for First Shot
 
-> Hi there,
+> Hi Andy,
 >
-> I'm Blake Criscuolo. I make highlight videos, websites and athlete apps for youth sports programs around Murfreesboro and Nashville.
+> First Shot has been helping Rutherford County kids since 2003, through basketball and the Academic All-Stars tutoring program.
 >
-> First Shot has been helping Rutherford County kids since 2003, through basketball and the Academic All-Stars tutoring program. I had an idea: a short video that tells that story for families, donors and partners, plus skill clips from the skills academy (only with families' permission).
+> I'm Blake Criscuolo, a web and video designer here in Nashville, focusing on youth sports programs. It got me thinking: a short video that tells that story for families, donors and partners, plus skill clips from your skills programs (only with families' permission).
 >
 > I'd be glad to make a free sample so you can see the style first. Would that be helpful? If not, just say so and I won't follow up.
 >
 > Blake Criscuolo
 > BlakeCriscuolo52@gmail.com
+> [MAILING ADDRESS: a P.O. box or a parent's business address. Never your home address. Fill this in before sending.]
 
-Check: [contact page](https://firstshottn.org/contact/) · [Boro Pulse](https://boropulse.com/?p=58163) (history). It's a nonprofit, so the Founding price fits if they're interested.
+Check: [contact page](https://firstshottn.org/contact/) · [Boro Pulse](https://boropulse.com/?p=58163) (history). It's a nonprofit, so the Founding price fits if they're interested. Andy Herzer is founder and executive director per the source; if that's no longer true, use "Hi there,".
 
 ### 22. The Basketball Laboratory (Hendersonville)
 **To:** CoachHolder@gmail.com
@@ -419,14 +421,15 @@ Check: [contact page](https://firstshottn.org/contact/) · [Boro Pulse](https://
 
 > Hi Coach Holder,
 >
-> I'm Blake Criscuolo. I build websites and highlight videos for youth basketball trainers and programs around Nashville.
+> I read about how you teach fundamentals along with lessons about winning, losing and life.
 >
-> I read about how you teach fundamentals along with lessons about winning, losing and life. I had an idea: a simple site where parents can see that approach, watch short training clips and book a session in one tap.
+> I'm Blake Criscuolo. I build websites and highlight videos, focusing on youth basketball trainers and programs around Nashville. What I pictured: a simple site where parents can see that approach, watch short training clips (only with families' permission) and book a session in one tap.
 >
-> I'd be glad to build a free demo so you can see it first. If you like it, delivery is about 4 days. Would that help? If not, just let me know and I won't follow up.
+> I'd be glad to build a free demo so you can see it first. If you like it, delivery is about 4 days. Want me to put it together? If not, just let me know and I won't follow up.
 >
 > Blake Criscuolo
 > BlakeCriscuolo52@gmail.com
+> [MAILING ADDRESS: a P.O. box or a parent's business address. Never your home address. Fill this in before sending.]
 
 Check: [City Lifestyle article](https://citylifestyle.com/articles/learning-life-lessons-through-basketball) (the email is listed there as the business contact). The article is undated, so check that he's still training (Instagram or Google) before sending.
 
@@ -434,22 +437,50 @@ Check: [City Lifestyle article](https://citylifestyle.com/articles/learning-life
 
 ## DMs (no published email)
 
-### Tennessee Tigers Travel Basketball: Instagram @tennesseetigers_ or X @TigersTennessee
-> Hey Coach, I'm Blake, and I make highlight videos and player pages for youth basketball programs in Nashville. With the Tigers' track record of sending players to college, I had an idea: a page for each player with their film, built for college coaches to scan fast. I'd be glad to build a free demo first. Interested?
+### Tennessee Tigers Travel Basketball: Instagram @tennesseetigers_ or X @TigersTennessee (Day 3)
+> Hey Coach, I'm Blake. I build websites, highlight videos and player pages, and I'm focusing on youth basketball programs around Nashville. Your bio's list of Tigers who went on to play in college stood out, so I had an idea: a recruiting page for each player with their film, built for college coaches to scan fast and made only with families' permission. I'd be glad to build a free demo first. Interested? If not, no worries, I won't message again.
 
-### Percy Priest Ducks: Instagram @percypriestducksfootball
-> Hi! I'm Blake, and I build websites and highlight videos for youth football programs around Nashville. For the biggest youth football and cheer program in Antioch, I had an idea: a season highlight video families can share, plus one home page with registration and schedules. Happy to build a free demo first, no commitment. Want me to put one together?
+### Percy Priest Ducks: Instagram @percypriestducksfootball (Day 3)
+> Hi! I'm Blake, and I build websites and highlight videos, focusing on youth football programs around Nashville. Your bio calls the Ducks the largest youth football and cheer program in Antioch, which got me thinking about a season highlight video families can share, made only with families' permission. Happy to build a free demo first, no commitment. Want me to put one together? If not, no worries, I won't message again.
 
-### Clarksville Crossovers: Instagram @clarksvillecrossovers (the published email is from a 2018 article)
-> Hey Coach, I'm Blake, and I make highlight videos and player pages for youth basketball programs in Middle Tennessee. With the Crossovers' 15U–17U teams getting PrepHoops coverage, I had an idea: a page for each player with their film, built for college coaches to scan fast. Happy to build a free demo first. Interested?
+Lead with video. They have their own site (ducksyouthfootball.com) and SportsEngine registration, which couldn't be viewed overnight. Only pitch a home page if their site looks thin when you check it.
 
-### Smyrna Youth Football & Cheer: Instagram @smyrnayouthfootball (confirm the 2026–27 season first)
-> Hi! I'm Blake, and I build websites and highlight videos for youth football and cheer programs around Smyrna and Nashville. I had an idea for you: one simple home page with registration, schedules and cheer info, plus a season highlight video families can share. Happy to build a free demo first, no commitment. Want me to put one together?
+### Clarksville Crossovers: Instagram @clarksvillecrossovers (Day 5; the published email is from a 2018 article)
+> Hey Coach, I'm Blake. I make highlight videos and websites, focusing on youth basketball programs in Middle Tennessee. I've seen the player mixtapes on your Facebook and the PrepHoops coverage of your 15U–17U teams, and I pictured each player's film on one clean profile page that college coaches can open from a link, built only with families' permission. Happy to build a free demo first. Want to see one? If not, no problem, I won't message again.
+
+Check the mixtapes are still on their Facebook before you mention them.
 
 ---
 
 ## On hold (don't contact yet)
-Club 51, Central Tennessee Soccer, 3D Vision Academy (no current activity or contact found). Lebanon Soccer Club (no published contact; director Samantha Thomas is named on lebanonsc.com, so look for a contact form there). Clarksville Kings 7v7, Bordeaux Eagles, Rockvale (not confirmed active for 2026). Tennessee Sol (only an X account that may be inactive). Williamson County Raptors (only a cheer Facebook page). Locked In QB (two different people are tied to the name; find out who runs it first). 1SZN (not verified). Coach J (Lessons.com messaging only; low value).
+
+Rockvale's newest dated item is its 2025 registration, and USA Football lists it as not enrolled. If you confirm a current season, send this:
+
+### 14. Rockvale Youth Football & Cheer
+**To:** rockvaleyouthfc@gmail.com
+**Subject:** An idea for the Rockets before next season
+
+> Hi Rockets team,
+>
+> I saw that the Rockets offer a need-based scholarship for football and cheer players, which is something families should see right away.
+>
+> I'm Blake Criscuolo, a web and video designer here in Nashville, focusing on youth sports programs. My idea: a home page where registration, cheer divisions, the scholarship and game days at Rockvale High are each one tap away, plus a season highlight video made only with families' permission.
+>
+> I'd be glad to build a free demo so you can see it first. If you like it, delivery is about 4 days.
+>
+> Want me to put it together? If not, just tell me and I won't follow up.
+>
+> Blake Criscuolo
+> BlakeCriscuolo52@gmail.com
+> [MAILING ADDRESS: a P.O. box or a parent's business address. Never your home address. Fill this in before sending.]
+
+Check **first** that the program is running a 2026–27 season (its USA Football listing says "not enrolled"): [TeamSnap site](https://rockvaleyouthfootballandcheer.teamsnapsites.com) · [scholarship page](https://rockvaleyouthfootballandcheer.teamsnapsites.com/?p=206). If you can't confirm it's active, skip it.
+
+### Smyrna Youth Football & Cheer: Instagram @smyrnayouthfootball (confirm the 2026–27 season first)
+> Hi! I'm Blake, and I build websites and highlight videos, focusing on youth football and cheer programs around Nashville. Since Smyrna's football and cheer are both rec and open to every kid, I had an idea: one simple home page where new families find registration, schedules and cheer info, plus a season highlight video they can share (made only with families' permission). Happy to build a free demo first, no commitment. Want me to put one together? If not, no worries, I won't message again.
+
+### Also on hold
+Club 51, Central Tennessee Soccer and 3D Vision Academy (no current activity or contact found). Locked In QB (two different people are tied to the name; find out who runs it first). 1SZN (not verified). Coach J (Lessons.com messaging only; low value). Lebanon Soccer Club (no published contact; director Samantha Thomas is named on lebanonsc.com, so look for a contact form there). Clarksville Kings 7v7 and Bordeaux Eagles (not confirmed active for 2026). Tennessee Sol (only an X account that may be inactive). Williamson County Raptors (only a cheer Facebook page).
 
 ---
 
@@ -459,11 +490,13 @@ Club 51, Central Tennessee Soccer, 3D Vision Academy (no current activity or con
 **To:** the contact address on [tnsoccer.org/annual-general-meeting](https://www.tnsoccer.org/annual-general-meeting/). Copy it from that page; it wasn't captured overnight.
 **Subject:** Question about attending the AGM as a vendor
 
+(Copy the deadline from the page itself. Add "at MTSU" only if the page shows that venue for the 2027 meeting. This is a question, not a pitch, so it needs no opt-out or address line.)
+
 > Hello,
 >
 > My name is Blake Criscuolo. I build websites, athlete apps and highlight videos for youth soccer clubs in Middle Tennessee.
 >
-> I saw that registration for the Annual General Meeting at MTSU closes December 17. Is the meeting open to non-member vendors, either to attend or through a sponsor or exhibitor option? If so, could you point me to how to register and any costs?
+> I saw on your website that registration for the Annual General Meeting closes December 17. Is the meeting open to non-member vendors, either to attend or through a sponsor or exhibitor option? If so, could you point me to how to register and any costs?
 >
 > Thank you,
 > Blake Criscuolo
