@@ -14,11 +14,11 @@ Everything is saved in your project on the branch `claude/high-ticket-offer-disc
 
 | What | Where |
 |---|---|
-| 15 personal first emails + 2 Instagram DMs, in send order (5 a day) | `outreach/overnight/first-emails.md` |
+| **22 personal first emails + 4 Instagram DMs**, in send order (5 a day, about 6 weekdays) | `outreach/overnight/first-emails.md` |
 | Verified contacts for your first 20 programs (12 published emails, each with a source link) | `outreach/overnight/contacts-existing.md` |
 | 25 new programs (Clarksville, Gallatin, Lebanon, Smyrna, Spring Hill, Franklin and more) | `prospects/new-prospects-2026-12.md` |
-| Contacts for the new programs | `prospects/new-prospects-contacts.md` (see the note at the bottom of this file) |
-| Tracker with all 45 programs, channels and priorities | `outreach/tracker.csv` |
+| Contacts for the new programs, plus 6 more basketball leads | `prospects/new-prospects-contacts.md` |
+| Tracker with all 51 programs, channels and priorities | `outreach/tracker.csv` |
 | When to pitch each sport, competitors, events, referral partners, add-on ideas, 30-day plan | `research/market-and-timing.md` |
 | Business setup: license, payments, taxes, what a parent signs | `business/setup-checklist.md` |
 | Instagram name, bio, profile picture, first 12 posts | `marketing/instagram/`, `marketing/instagram-launch-plan.md` |
@@ -35,6 +35,8 @@ Everything is saved in your project on the branch `claude/high-ticket-offer-disc
 - Removed the broken "@[YOUR INSTAGRAM]" link. Send me your handle and I'll add it back.
 
 ## Things I found that you should know
+- **Many "no website" programs have one now.** Gallatin SC, Mt. Juliet Bears, Blackman, Stewarts Creek, BRIGADE, Stones River and Donelson Hermitage all moved to their own domains. Their emails pitch highlight videos or an app instead of a new site.
+- **Not confirmed active for 2026:** Rockvale, Bordeaux Eagles, Clarksville Kings 7v7 and Smyrna. Check before contacting them.
 - **Timing:** rec soccer and flag football registration is open right now. Basketball tryouts start in late January. Youth tackle football registration opens around Feb 1. Club soccer tryouts are in May. Pitch in that order.
 - **Your best line against TeamSnap and similar tools:** "Keep your registration where it is. Every button on my site points to it." Coaches don't want to switch systems.
 - **Business license:** under $3,000 a year you likely don't need one. From $3,000 you need a $15–$30 license from the Davidson County Clerk. Your second Founding client crosses that line. The email to ask the Clerk is in the setup checklist.

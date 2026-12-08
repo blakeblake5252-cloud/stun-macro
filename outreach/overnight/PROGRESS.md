@@ -9,7 +9,7 @@ Blake is asleep. Do not send emails (drafts only). Do not create a PR. Push to c
 - [x] D. Business setup checklist, Instagram launch plan, case study, Google profile advice, referral/follow-up scripts → business/, marketing/
 - [x] E. Portfolio site: FAQ section (7 questions) added and published; placeholder Instagram link removed; source backed up to site-source/
 - [x] E2. Standalone HTML version of the site for own-domain hosting → site-static/ (checked in a browser: desktop and phone, image loads)
-- [~] F. First emails: 15 emails + 2 DMs in outreach/overnight/first-emails.md. More once the contacts-gap agent finishes (prospects/new-prospects-contacts.md)
+- [x] F. First emails: 22 emails + 4 DMs in outreach/overnight/first-emails.md
 - [x] G. tracker.csv updated: 45 programs, with channels and priorities
 - [ ] H. Fact-check pass on agent outputs (spot-check sources, remove anything unverifiable)
 - [ ] I. MORNING.md summary for Blake, then commit and push
@@ -24,3 +24,4 @@ Blake is asleep. Do not send emails (drafts only). Do not create a PR. Push to c
 - 05:00Z: D done. Fixed the launch checklist testimonial line (ask every client; no Google reviews from founding clients). Made Cameron references gender-neutral.
 - 05:20Z: TSSA inquiry email added. Sample recruiting profile built and published (https://claude.ai/artifact/KXQazUvwUhsdEZTVumKwdi, source samples/recruiting-profile/). Blake asked for Instagram name/bio/pfp: done → marketing/instagram/.
 - Waiting on: contacts-gap agent → prospects/new-prospects-contacts.md, then write emails for new verified contacts, then H (fact-check) and I (MORNING.md).
+- 05:35Z: contacts-gap agent done (10 of 11 contacts found, 6 basketball leads). Emails 16–22 + 2 DMs written; tracker at 51 programs; MORNING.md updated. Left: H (final fact-check pass).
