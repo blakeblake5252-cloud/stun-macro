@@ -62,7 +62,7 @@ Include this in the handoff message:
 
 ## 5. Testimonial request (send 1 to 2 weeks after launch)
 
-Only send this if things went well. Never pressure.
+Send this to every client, not only the happy ones; asking only satisfied clients can make your reviews misleading. Founding clients keep their discount whatever they write. Never pressure, and never ask a founding client for a Google review (Google doesn't allow reviews given in exchange for a discount).
 
 > Hi [Coach name], it's been [time] since launch. How are families finding the new site and app?
 >

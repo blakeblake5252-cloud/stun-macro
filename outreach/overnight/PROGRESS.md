@@ -6,7 +6,7 @@ Blake is asleep. Do not send emails (drafts only). Do not create a PR. Push to c
 - [x] A. Verified contacts: 12 with a published email, 3 DM-only, 5 on hold → outreach/overnight/contacts-existing.md
 - [x] B. 25 new prospects → prospects/new-prospects-2026-12.md
 - [x] C. Market and timing research → research/market-and-timing.md
-- [ ] D. Business setup and marketing kit → business/, marketing/ (agent running)
+- [x] D. Business setup checklist, Instagram launch plan, case study, Google profile advice, referral/follow-up scripts → business/, marketing/
 - [x] E. Portfolio site: FAQ section (7 questions) added and published; placeholder Instagram link removed; source backed up to site-source/
 - [x] E2. Standalone HTML version of the site for own-domain hosting → site-static/ (checked in a browser: desktop and phone, image loads)
 - [~] F. First emails: 15 emails + 2 DMs in outreach/overnight/first-emails.md. More once the contacts-gap agent finishes (prospects/new-prospects-contacts.md)
@@ -21,3 +21,4 @@ Blake is asleep. Do not send emails (drafts only). Do not create a PR. Push to c
 - 04:35Z: A and B done. Wrote 12 emails + 2 DMs for the existing list → outreach/overnight/first-emails.md. Next: emails for the new prospects.
 - 04:45Z: wrote emails 13–15; tracker updated; started agent to fill contact gaps for the new prospects.
 - 04:50Z: C done. Monthly Plan copy now names its contents (site v1796703408-54ca). Spot-checked the Tempo merger (confirmed by Murfreesboro Pulse).
+- 05:00Z: D done. Fixed the launch checklist testimonial line (ask every client; no Google reviews from founding clients). Made Cameron references gender-neutral.
