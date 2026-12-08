@@ -55,4 +55,4 @@ Everything is saved in your project on the branch `claude/high-ticket-offer-disc
 ## Notes
 - Both sample pages are private until you share them from their page on claude.ai (Share button). Share them before you put the links in emails.
 - No pull request was opened.
-- The Gmail account connected to Claude is nashdesign615. Once you've switched the connector to BlakeCriscuolo52, a new session can turn these emails into Gmail drafts for you.
+- **Day 1's five emails are already drafts in BlakeCriscuolo52@gmail.com** (made Dec 8, about 12:50 UTC). Fill in the mailing-address line in each one before you send. Ask me to turn the next day's emails into drafts the same way.
