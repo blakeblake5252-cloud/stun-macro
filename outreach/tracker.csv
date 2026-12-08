@@ -1,21 +1,46 @@
 program,sport,city,priority,site_checked_yn,contact_channel,date_first_message,date_follow_up_1,date_follow_up_2,reply,demo_sent,outcome,notes
-"BRIGADE Basketball Club (TN Brigade)",Basketball,"Murfreesboro / Eagleville",High,,,,,,,,,
-"Club 51",Basketball,"Mt. Juliet",High,,,,,,,,,
-"Tennessee Tigers Travel Basketball",Basketball,Franklin,High,,,,,,,,,
-"Above the Rim Gym (ARG) Academy",Basketball,Murfreesboro,Med,,,,,,,,,"Confirm program is active first"
-"Handles X Buckets",Basketball,Nashville,Med,,,,,,,,,
-"Swish Works",Basketball,Hendersonville,Med,,,,,,,,,"Listing shows Closed; confirm open first"
-"STARS Basketball Club",Basketball,"Franklin / Hendersonville",Med,,,,,,,,,
-"Stones River Futbol Club",Soccer,"Smyrna",High,,,,,,,,,
-"Mount Juliet Soccer Club",Soccer,"Mt. Juliet",High,,,,,,,,,
-"Central Tennessee Soccer (CTS)",Soccer,"Mt. Juliet",High,,,,,,,,,
-"One Goal Sports",Soccer,Murfreesboro,High,,,,,,,,,
-"Nashville Soccer Academy w/ Coach J",Soccer,Nashville,High,,,,,,,,,
-"Tennessee Tempo FC Academy",Soccer,Murfreesboro,Med,,,,,,,,,"Confirm status of Hawks FC merger"
-"Tennessee United Soccer Club (TUSC)",Soccer,"Hendersonville / Goodlettsville",Low,,,,,,,,,
-"3D Vision Academy Nashville",Football,"Madison (Nashville)",High,,,,,,,,,"Listed as not currently enrolled; confirm active first"
-"Percy Priest Ducks Youth Football & Cheer",Football,"Nashville (Hermitage)",High,,,,,,,,,
-"Donelson Hermitage Warriors",Football,"Donelson / Hermitage (Nashville)",High,,,,,,,,,
-"Hendersonville Civitan Flag Football / Civitan Titans",Football,Hendersonville,Med,,,,,,,,,"Listed as not enrolled; confirm active first"
-"Locked In QB",Football,"Nashville / Brentwood",High,,,,,,,,,
-"1SZN Speed & Skills Training",Football,Brentwood,High,,,,,,,,,
+BRIGADE Basketball Club (TN Brigade),Basketball,Murfreesboro / Eagleville,High,,email: brigadebasketball@gmail.com,,,,,,,Draft #3 in overnight/first-emails.md. New site still lists 2025 tryouts.
+Club 51,Basketball,Mt. Juliet,Hold,,none found,,,,,,,No current activity or contact found.
+Tennessee Tigers Travel Basketball,Basketball,Franklin,High,,DM: IG @tennesseetigers_ / X @TigersTennessee,,,,,,,DM draft in first-emails.md.
+Above the Rim Gym (ARG) Academy,Basketball,Murfreesboro,Med,,email: georgegibson@abovetherimgym.com (old source); backup FB DM,,,,,,,Draft #10. Confirm still active.
+Handles X Buckets,Basketball,Nashville,Med,,email: info@handlesandbuckets.org; form handlesxbuckets.com/contact-us,,,,,,,Draft #7. Site is handlesxbuckets.com.
+Swish Works,Basketball,Hendersonville,Low,,email: support@swishworks.net,,,,,,,Draft #11. Open (event Oct 2026). Highlight-video pitch only.
+STARS Basketball Club,Basketball,Franklin / Hendersonville,Med,,email: LAkridge@StarsBasketballClub.com,,,,,,,Draft #9. Large org.
+Stones River Futbol Club,Soccer,Smyrna,Med,,email: contact@stonesriverfc.org,,,,,,,Draft #5. Now on stonesriverfc.org.
+Mount Juliet Soccer Club,Soccer,Mt. Juliet,Med,,email: mountjulietsoccerclub@gmail.com,,,,,,,"Draft #8. Private lessons, not a team club."
+Central Tennessee Soccer (CTS),Soccer,Mt. Juliet,Hold,,none found,,,,,,,May be defunct.
+One Goal Sports,Soccer,Murfreesboro,High,,email: admin@onegoalsports.net,,,,,,,Draft #2.
+Nashville Soccer Academy w/ Coach J,Soccer,Nashville,Low,,Lessons.com messaging only,,,,,,,
+Tennessee Tempo FC Academy,Soccer,Murfreesboro,High,,email: Admin@TennesseeTempoFC.com (Gift Ndam),,,,,,,Draft #1. Merged with Hawks FC; two sites.
+Tennessee United Soccer Club (TUSC),Soccer,Hendersonville / Goodlettsville,Low,,email: jonathanwayland@tnunitedsc.com,,,,,,,Draft #12. App/highlight pitch only.
+3D Vision Academy Nashville,Football,Madison (Nashville),Hold,,none found,,,,,,,Likely inactive.
+Percy Priest Ducks Youth Football & Cheer,Football,Nashville (Hermitage),Med,,DM: IG @percypriestducksfootball,,,,,,,DM draft. Located in Antioch.
+Donelson Hermitage Warriors,Football,Donelson / Hermitage (Nashville),Med,,email: donelsonwarriors@gmail.com (Darryl Goins),,,,,,,Draft #4.
+Hendersonville Civitan Flag Football / Civitan Titans,Football,Hendersonville,Med,,email: civitantitans@gmail.com,,,,,,,Draft #6. 2027 registration opens spring.
+Locked In QB,Football,Nashville / Brentwood,Hold,,unclear,,,,,,,Two different people tied to the name. Resolve first.
+1SZN Speed & Skills Training,Football,Brentwood,Hold,,unverified,,,,,,,
+Clarksville Soccer Club,Soccer,Clarksville,High,,email: cscacademydirector@gmail.com,,,,,,,Draft #13.
+Rockvale Youth Football & Cheer,Football,Rockvale / Murfreesboro,High,,email: rockvaleyouthfc@gmail.com,,,,,,,Draft #14. Confirm active first.
+Gallatin Soccer Club,Soccer,Gallatin,High,,pending (contacts agent),,,,,,,
+Clarksville Crossovers,Basketball,Clarksville,High,,pending (email source not pinned),,,,,,,
+Mt. Juliet Youth Football & Cheer,Football,Mt. Juliet,High,,pending,,,,,,,
+Lebanon Soccer Club,Soccer,Lebanon,High,,pending,,,,,,,New club; Founding Program fit.
+Tennessee Sol,Basketball,Clarksville,High,,pending,,,,,,,Do not contact via school coaching role.
+Blackman Youth Football Association,Football,Murfreesboro,High,,pending (Facebook),,,,,,,
+Clarksville Kings 7v7,Football,Clarksville,High,,Jotform / USA Football listing,,,,,,,Confirm active.
+Smyrna Youth Football & Cheer,Football,Smyrna,High,,pending,,,,,,,
+Stewarts Creek Hawks,Football,Smyrna,High,,USA Football listing,,,,,,,
+Williamson County Raptors,Football,Spring Hill,High,,Spring Hill Chamber listing,,,,,,,
+Bordeaux Eagles,Football,Nashville,High,,USA Football listing,,,,,,,Confirm active.
+TC's Basketball Training,Basketball,Brentwood / Franklin,High,,Lessons.com,,,,,,,Starter site + clips.
+Brandon Turner (trainer),Basketball,Franklin / Brentwood,High,,Lessons.com / CoachUp,,,,,,,
+Inspired Athletes,Basketball,Nashville,High,,Thumbtack,,,,,,,
+Kevin Watkins (speed),Multi-sport,Gallatin,High,,CoachUp,,,,,,,
+Max Straneva (speed),Multi-sport,Spring Hill,High,,CoachUp,,,,,,,
+Clarksville Screaming Eagles,Football,Clarksville,Med,,pending,,,,,,,
+JR Bison Football,Football,Gallatin,Med,,Blast Athletics page,,,,,,,Confirm active; buyer unclear.
+Mid-TN Wolfpack 7v7,Football,Murfreesboro,Med,,none found,,,,,,,Newest evidence 2023.
+Brown Basketball Training,Basketball,Murfreesboro,Med,,CoachUp (profile not pinned),,,,,,,
+Wilson United Soccer Club,Soccer,Lebanon,Med,,none current,,,,,,,Confirm active.
+Inter Nashville FC,Soccer,Antioch,Med,,internashfc.com/about,,,,,,,Confirm youth program.
+Franklin Cowboys,Football,Franklin,Low,,email: info@franklincowboys.org,,,,,,,Draft #15. Highlight-video pitch.

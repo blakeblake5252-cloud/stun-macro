@@ -8,7 +8,7 @@ Each email is personalized from `contacts-existing.md`. **None have been sent.**
 3. If your portfolio site is public by then (shared link or your own domain), add the link under your name. If not, leave it out.
 4. Log it in `outreach/tracker.csv` with today's date. Follow-ups go out on day 3–4 and day 8–10 (templates are in `outreach-kit.md`, section 4).
 
-**Pace:** 5 a day, sent between 8 and 10am on a weekday. Day 1 = emails 1–5, Day 2 = 6–10, Day 3 = 11–12 plus the two DMs.
+**Pace:** 5 a day, sent between 8 and 10am on a weekday. Day 1 = emails 1–5, Day 2 = 6–10, Day 3 = 11–12 plus the two DMs, Day 4 = 13–15 (plus any new contacts added below).
 
 **Every email ends with an easy way to opt out.** Keep that line. See MORNING.md for one open question about adding a mailing address.
 
@@ -247,6 +247,65 @@ Check: [connect page](https://www.swishworks.net/connectwithus) · [Main Street 
 > BlakeCriscuolo52@gmail.com
 
 Check: [tryouts page](https://tnunitedsc.com/players/tryouts/) · [leadership page](https://tnunitedsc.com/about-us/leadership/). Their site is solid, so don't pitch a redesign.
+
+---
+
+## Day 4 (new prospects with a published email)
+
+### 13. Clarksville Soccer Club
+**To:** cscacademydirector@gmail.com
+**Subject:** A free demo for Clarksville Soccer Club
+
+> Hi there,
+>
+> I'm Blake Criscuolo. I build websites, athlete apps and highlight videos for youth soccer clubs in Middle Tennessee.
+>
+> I was reading about the fields at the LifePoint Church complex that CSC families and volunteers helped build and maintain, which is a great story for a club. I had an idea: a home page that tells that story and puts registration, tryouts and field status one tap away on a phone, working with the Blue Sombrero registration you already use.
+>
+> I'd like to build a free demo so you can see it first. If you go ahead, delivery is about 4 days.
+>
+> Would that be useful? If not, just let me know and I won't follow up.
+>
+> Blake Criscuolo
+> BlakeCriscuolo52@gmail.com
+
+Check: [Fall '25 PDP packet](https://dt5602vnjxv0c.cloudfront.net/portals/2757/docs/fall%2025%20pdp%20welcome%20packet.pdf) (email source) · [ClarksvilleNow story](https://clarksvillenow.com/?p=211701) (fields detail) · [club site](https://clubs.bluesombrero.com/clarksvilletnsc). This address is the academy director's role email. If the club site lists a general or executive director email (Kean Barclay is Exec. Director), use that instead.
+
+### 14. Rockvale Youth Football & Cheer
+**To:** rockvaleyouthfc@gmail.com
+**Subject:** An idea for the Rockets before next season
+
+> Hi Rockets team,
+>
+> I'm Blake Criscuolo. I build websites and highlight videos for youth football and cheer programs around Murfreesboro and Nashville.
+>
+> I saw that the Rockets run a scholarship program so kids can play whatever their family's finances, which is something families should see right away. I had an idea: a home page where registration, cheer divisions, the scholarship and game days at Rockvale High are each one tap away, plus a season highlight video.
+>
+> I'd be glad to build a free demo so you can see it first. If you like it, delivery is about 4 days.
+>
+> Would you like me to put it together? If not, just tell me and I won't follow up.
+>
+> Blake Criscuolo
+> BlakeCriscuolo52@gmail.com
+
+Check **first** that the program is running a 2026–27 season (its USA Football listing says "not enrolled"): [TeamSnap site](https://rockvaleyouthfootballandcheer.teamsnapsites.com) · [scholarship page](https://rockvaleyouthfootballandcheer.teamsnapsites.com/?p=206). If you can't confirm it's active, skip it.
+
+### 15. Franklin Cowboys (Franklin Youth Football & Cheer)
+**To:** info@franklincowboys.org
+**Subject:** A season highlight video for the Cowboys
+
+> Hi there,
+>
+> I'm Blake Criscuolo. I make highlight videos, athlete apps and websites for youth football programs around Nashville and Franklin.
+>
+> More than 55 years of Franklin Cowboys football is a lot of history to show off. I had an idea: a season highlight video families can share, and short clips from camps like your June youth camp, to put on your site and socials (with families' permission).
+>
+> I'd be glad to make a free sample so you can see the style first. Would that be useful? If the timing isn't right, just let me know and I won't follow up.
+>
+> Blake Criscuolo
+> BlakeCriscuolo52@gmail.com
+
+Check: [City of Franklin page](https://www.franklintn.gov/government/departments-k-z/parks/athletics-sports/sports-programs) (email source) · [camp story](https://williamsonsource.com/franklin-cowboys-hosting-youth-football-camp). They have their own site, so don't pitch a redesign.
 
 ---
 

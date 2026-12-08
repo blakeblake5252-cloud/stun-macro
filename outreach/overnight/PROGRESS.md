@@ -9,8 +9,8 @@ Blake is asleep. Do not send emails (drafts only). Do not create a PR. Push to c
 - [ ] D. Business setup and marketing kit → business/, marketing/ (agent running)
 - [x] E. Portfolio site: FAQ section (7 questions) added and published; placeholder Instagram link removed; source backed up to site-source/
 - [x] E2. Standalone HTML version of the site for own-domain hosting → site-static/ (checked in a browser: desktop and phone, image loads)
-- [ ] F. Personalized first emails for every verified contact → outreach/overnight/emails/ (after A and B)
-- [ ] G. Update tracker.csv with the new prospects and contacts (after A and B)
+- [~] F. First emails: 15 emails + 2 DMs in outreach/overnight/first-emails.md. More once the contacts-gap agent finishes (prospects/new-prospects-contacts.md)
+- [x] G. tracker.csv updated: 45 programs, with channels and priorities
 - [ ] H. Fact-check pass on agent outputs (spot-check sources, remove anything unverifiable)
 - [ ] I. MORNING.md summary for Blake, then commit and push
 
@@ -19,3 +19,4 @@ Blake is asleep. Do not send emails (drafts only). Do not create a PR. Push to c
 - 04:12Z: E done. Site version 1796703061-3685 live.
 - 04:20Z: built site-static/.
 - 04:35Z: A and B done. Wrote 12 emails + 2 DMs for the existing list → outreach/overnight/first-emails.md. Next: emails for the new prospects.
+- 04:45Z: wrote emails 13–15; tracker updated; started agent to fill contact gaps for the new prospects.
