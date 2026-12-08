@@ -42,14 +42,14 @@ Everything is saved in your project on the branch `claude/high-ticket-offer-disc
 - **Timing:** rec soccer and flag football registration is open right now. Basketball tryouts start in late January. Youth tackle football registration opens around Feb 1. Club soccer tryouts are in May. Pitch in that order.
 - **Your best line against TeamSnap and similar tools:** "Keep your registration where it is. Every button on my site points to it." Coaches don't want to switch systems.
 - **Business license:** under $3,000 a year you likely don't need one. From $3,000 you need a $15–$30 license from the Davidson County Clerk. Your second Founding client crosses that line. The email to ask the Clerk is in the setup checklist.
-- **Payments:** Stripe lets you sign up at 13, but a parent has to take over as account owner before you can get paid. Square, Venmo and PayPal need a parent to own the account.
+- **Payments (decided: Stripe, PayPal, Venmo and Cash App):** each one needs a parent as the account owner. Stripe lets you sign up at 13, but a parent takes over before you can get paid. Venmo and Cash App must be business accounts, not personal ones. Setup steps and a "How to pay" block for invoices are in `business/setup-checklist.md`, section 1.5.
 - **Ask an accountant:** Tennessee may charge sales tax on custom software (the app part). Website design is not taxed. Also ask whose income it is for taxes if the payment account is in a parent's name.
 - **Fixed:** the launch checklist said to ask for testimonials "only if things went well." That conflicts with your founding deal and FTC rules, so it now says to ask every client.
 - **Hold off on a Google Business Profile.** Google wants businesses that meet customers in person. Details are in `marketing/google-business-profile.md`.
 
 ## Decisions for you
 1. **Mailing address:** decided for Day 1. Use the same one in every email from now on. If it's your home address, switch to a P.O. box (about $5–$10 a month) or a parent's business address before Day 2.
-2. **Which payment setup** (with a parent): Stripe with the parent as owner is the simplest.
+2. ~~Which payment setup~~ **Decided:** Stripe, PayPal, Venmo and Cash App, all owned by a parent, all paying out to one business account. Set them up with a parent before your first invoice.
 3. **Own domain:** about $10–$20 a year for blakecriscuolo.com or similar. With it, your emails can link to a real site instead of a private Claude page.
 
 ## Notes

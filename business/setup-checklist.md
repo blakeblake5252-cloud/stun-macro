@@ -65,7 +65,7 @@ Sources: Nashville.gov, County Clerk, Apply for a Business License: https://nash
 
 Source: Metro Codes, Home Occupation Permits: https://www.nashville.gov/departments/codes/construction-and-permits/land-use-and-zoning-information/zoning-examinations/home-occupation-permits
 
-### 1.5 Payments: pick one setup with a parent **[PARENT]**
+### 1.5 Payments: set up Stripe, PayPal, Venmo and Cash App with a parent **[PARENT]**
 
 You're 16, so most payment services won't let you be the account owner yourself:
 
@@ -76,12 +76,32 @@ You're 16, so most payment services won't let you be the account owner yourself:
 | **Venmo Business Profile** | A personal Venmo account requires you to be **18 (or the age of majority in your state)**. A business profile runs on a personal account's login, and Venmo's teen accounts can't create business profiles. | Only works on a parent's account. Fine as a backup, not ideal for $1,500+ invoices. |
 | **PayPal** | Must be 18 or the age of majority. | Parent-owned only. |
 
-- [ ] Choose **one** main way to get paid (Stripe with a parent as owner is the cleanest for invoices).
+**Decision (Dec 8, 2026): accept all four: Stripe, PayPal, Venmo and Cash App.** Clients pick whichever is easiest for them. Set each one up like this:
+
+- [ ] **Stripe (main one for invoices):** create the account, then a parent takes over as owner. Send every invoice through Stripe Invoicing; it takes card or bank payment and keeps a clean record. Best for the $1,500 and $3,500 packages.
+- [ ] **PayPal:** a parent opens a **PayPal Business** account (free to open). Send PayPal invoices from it, or share a PayPal.me link.
+- [ ] **Venmo:** a parent turns on a **Venmo Business Profile** on their own Venmo (no monthly cost; it runs on their login). Never take client payments on a plain personal Venmo: Venmo's rules allow business payments only through a business profile (or payments the sender marks as a purchase), and it can hold or reverse payments that break that rule. Seller fee is about 1.9% + $0.10 per payment; check Venmo's fee page for the current rate.
+- [ ] **Cash App:** you can't use your own teen account for this. A teen (13–17) Cash App account needs a parent to sponsor it, and I couldn't confirm Cash App lets a teen account take business payments. So use a **Cash App for Business** account (`$cashtag`) that a parent owns. Business accounts pay a fee on each payment they receive; check Cash App's business fee page.
+- [ ] **All four pay out to the separate business account** in 1.6, never a family account.
+- [ ] **Log every payment** in the Money In tab (1.7) the day it arrives, with "Paid by" set to Stripe, PayPal, Venmo or Cash App and the fee taken. Four apps means four places money can hide at tax time; the log keeps it in one place.
+- [ ] Turn on notifications in all four apps so no payment sits unnoticed.
+- [ ] **[CONFIRM] with an accountant:** PayPal, Venmo, Cash App and Stripe can send the account owner a 1099-K for business payments over the federal reporting threshold. Since a parent owns the accounts, ask how to report it so the income isn't counted twice or under the wrong person (see 2.5).
+
+**Paste this "How to pay" block at the bottom of every invoice and proposal** (fill in the handles):
+
+> **How to pay**
+> - Card or bank transfer: use the "Pay invoice" button on this invoice (Stripe)
+> - PayPal: [paypal.me/YOURLINK]
+> - Venmo: [@YOUR-BUSINESS-PROFILE]
+> - Cash App: [$YOURCASHTAG]
+>
+> Please put the invoice number in the payment note.
+
 - [ ] Payouts go to the separate account in 1.6, not a family account.
 - [ ] Look up the current card and invoice fees on the service's pricing page so you know what you actually keep. Don't guess.
 - [ ] **[CONFIRM] with an accountant:** if the payment account is in a parent's name and uses a parent's tax ID, the income may get reported under the parent. Decide up front whose name and tax number the account uses. See 2.5.
 
-Sources: Stripe, Age requirement to create a Stripe account: https://support.stripe.com/questions/age-requirement-to-create-a-stripe-account · Stripe Services Agreement: https://stripe.com/legal/ssa · Square, Sign-up troubleshooting: https://square.com/help/us/en/article/5057 · Venmo legal / User Agreement: https://venmo.com/legal/terms · Venmo, Business Profiles FAQ: https://help.venmo.com/hc/en-us/articles/360043677373-Business-Profiles-FAQ · PayPal User Agreement: https://www.paypal.com/us/legalhub/paypal/useragreement-full
+Sources: Cash App for teens: https://cash.app/learn/getting-started/cash-app-for-teens-how-teen-accounts-work · Venmo, business profile fees: https://help.venmo.com/hc/en-us/articles/1500003204302-Fees · Stripe, Age requirement to create a Stripe account: https://support.stripe.com/questions/age-requirement-to-create-a-stripe-account · Stripe Services Agreement: https://stripe.com/legal/ssa · Square, Sign-up troubleshooting: https://square.com/help/us/en/article/5057 · Venmo legal / User Agreement: https://venmo.com/legal/terms · Venmo, Business Profiles FAQ: https://help.venmo.com/hc/en-us/articles/360043677373-Business-Profiles-FAQ · PayPal User Agreement: https://www.paypal.com/us/legalhub/paypal/useragreement-full
 
 ### 1.6 Keep business money separate **[PARENT]**
 - [ ] Open one checking account used **only** for the business. At 16 this is usually a teen or joint checking account with a parent as co-owner. Ask your family's bank what they offer for under-18s.
