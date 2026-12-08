@@ -321,3 +321,24 @@ Check: [City of Franklin page](https://www.franklintn.gov/government/departments
 
 ## On hold (don't contact yet)
 Club 51, Central Tennessee Soccer, 3D Vision Academy (no current activity or contact found). Locked In QB (two different people are tied to the name; find out who runs it first). 1SZN (not verified). Coach J (Lessons.com messaging only; low value).
+
+---
+
+## Other emails to send this week
+
+### Tennessee State Soccer Association: can a vendor attend the annual meeting? (send by Dec 10; registration reportedly closes Dec 17)
+**To:** the contact address on [tnsoccer.org/annual-general-meeting](https://www.tnsoccer.org/annual-general-meeting/). Copy it from that page; it wasn't captured overnight.
+**Subject:** Question about attending the AGM as a vendor
+
+> Hello,
+>
+> My name is Blake Criscuolo. I build websites, athlete apps and highlight videos for youth soccer clubs in Middle Tennessee.
+>
+> I saw that registration for the Annual General Meeting at MTSU closes December 17. Is the meeting open to non-member vendors, either to attend or through a sponsor or exhibitor option? If so, could you point me to how to register and any costs?
+>
+> Thank you,
+> Blake Criscuolo
+> BlakeCriscuolo52@gmail.com
+
+### Davidson County Clerk: do I need a business license?
+The ready-to-send email is in `business/setup-checklist.md`. Send it with a parent.
