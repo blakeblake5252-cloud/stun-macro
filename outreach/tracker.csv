@@ -1,0 +1,21 @@
+program,sport,city,priority,site_checked_yn,contact_channel,date_first_message,date_follow_up_1,date_follow_up_2,reply,demo_sent,outcome,notes
+"BRIGADE Basketball Club (TN Brigade)",Basketball,"Murfreesboro / Eagleville",High,,,,,,,,,
+"Club 51",Basketball,"Mt. Juliet",High,,,,,,,,,
+"Tennessee Tigers Travel Basketball",Basketball,Franklin,High,,,,,,,,,
+"Above the Rim Gym (ARG) Academy",Basketball,Murfreesboro,Med,,,,,,,,,"Confirm program is active first"
+"Handles X Buckets",Basketball,Nashville,Med,,,,,,,,,
+"Swish Works",Basketball,Hendersonville,Med,,,,,,,,,"Listing shows Closed; confirm open first"
+"STARS Basketball Club",Basketball,"Franklin / Hendersonville",Med,,,,,,,,,
+"Stones River Futbol Club",Soccer,"Smyrna",High,,,,,,,,,
+"Mount Juliet Soccer Club",Soccer,"Mt. Juliet",High,,,,,,,,,
+"Central Tennessee Soccer (CTS)",Soccer,"Mt. Juliet",High,,,,,,,,,
+"One Goal Sports",Soccer,Murfreesboro,High,,,,,,,,,
+"Nashville Soccer Academy w/ Coach J",Soccer,Nashville,High,,,,,,,,,
+"Tennessee Tempo FC Academy",Soccer,Murfreesboro,Med,,,,,,,,,"Confirm status of Hawks FC merger"
+"Tennessee United Soccer Club (TUSC)",Soccer,"Hendersonville / Goodlettsville",Low,,,,,,,,,
+"3D Vision Academy Nashville",Football,"Madison (Nashville)",High,,,,,,,,,"Listed as not currently enrolled; confirm active first"
+"Percy Priest Ducks Youth Football & Cheer",Football,"Nashville (Hermitage)",High,,,,,,,,,
+"Donelson Hermitage Warriors",Football,"Donelson / Hermitage (Nashville)",High,,,,,,,,,
+"Hendersonville Civitan Flag Football / Civitan Titans",Football,Hendersonville,Med,,,,,,,,,"Listed as not enrolled; confirm active first"
+"Locked In QB",Football,"Nashville / Brentwood",High,,,,,,,,,
+"1SZN Speed & Skills Training",Football,Brentwood,High,,,,,,,,,
