@@ -8,6 +8,7 @@ Blake is asleep. Do not send emails (drafts only). Do not create a PR. Push to c
 - [ ] C. Market and timing research → research/market-and-timing.md (agent running)
 - [ ] D. Business setup and marketing kit → business/, marketing/ (agent running)
 - [x] E. Portfolio site: FAQ section (7 questions) added and published; placeholder Instagram link removed; source backed up to site-source/
+- [x] E2. Standalone HTML version of the site for own-domain hosting → site-static/ (checked in a browser: desktop and phone, image loads)
 - [ ] F. Personalized first emails for every verified contact → outreach/overnight/emails/ (after A and B)
 - [ ] G. Update tracker.csv with the new prospects and contacts (after A and B)
 - [ ] H. Fact-check pass on agent outputs (spot-check sources, remove anything unverifiable)
@@ -16,3 +17,4 @@ Blake is asleep. Do not send emails (drafts only). Do not create a PR. Push to c
 ## Log
 - 04:10Z: started agents A–D.
 - 04:12Z: E done. Site version 1796703061-3685 live.
+- 04:20Z: built site-static/.
