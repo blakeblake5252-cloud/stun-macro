@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sample Recruiting Profile</title>
+<meta name="claude:search" content="A sample basketball recruiting profile page for a fictional high school guard, built as a portfolio piece. It shows a shot chart, a highlight reel with chapters, season stats and a contact route through the program. Bold royal blue and orange, like a scouting card or player page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@700;800&family=Saira:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: confident, clean, the way a college scout wants it: facts first, nothing to dig for.
+   IDEA: a player's scouting card, the sheet a recruiter keeps on a prospect.
+   PICTURE: a half-court shot chart of made and missed shots, drawn large in the first screen.
+   COLOUR and TYPE: royal blue field, white, basketball orange accent. Saira Condensed for names and numbers, Saira for text.
+   LAYOUT: name and measurables left, shot chart right; then reel, stats, upcoming events, contact. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1330);--ink:light-dark(#0f1a3d,#eef1fb);--mute:light-dark(#4a5578,#a9b3d6);--line:light-dark(#d9deee,#26315c);--card:light-dark(#f3f5fc,#141d44);--blue:#1f3fc4;--blue2:#16309b;--orange:#ff7a1a;--chalk:#ffffff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Saira,system-ui,sans-serif;overflow-x:clip}
+h1,h2,.num{font-family:'Saira Condensed','Arial Narrow',sans-serif;font-weight:800;line-height:1.05;margin:0}
+h2{font-size:clamp(32px,4vw,44px);text-wrap:balance}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.note{background:var(--orange);color:#1a0d00;font-size:14px;font-weight:600;padding:10px max(5vw,16px);text-align:center}
+.hero{background:var(--blue);color:var(--chalk)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.jersey{font-size:20px;font-weight:600;opacity:.85}
+h1{font-size:clamp(56px,8vw,104px);letter-spacing:.005em}
+.meta{font-size:19px;margin:10px 0 24px}
+.meas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid rgba(255,255,255,.35);border-bottom:2px solid rgba(255,255,255,.35)}
+.meas div{padding:14px 0}
+.meas div+div{border-left:2px solid rgba(255,255,255,.2);padding-left:14px}
+.meas .num{font-size:clamp(30px,3.4vw,40px);white-space:nowrap}
+.meas small{display:block;font-size:14px;opacity:.8}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:10px;font-weight:600;text-decoration:none;border:2px solid var(--chalk)}
+.btn.solid{background:var(--orange);border-color:var(--orange);color:#1a0d00}
+.chart{background:var(--blue2);border-radius:18px;padding:16px}
+.chart svg{display:block;width:100%;height:auto}
+.legend{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:14px;margin:10px 4px 2px}
+.dot{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.reel{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:28px;margin-top:24px}
+.screen{aspect-ratio:16/9;border-radius:16px;background:linear-gradient(160deg,#1a2a6e,#070c24);position:relative;display:grid;place-items:center;color:#fff;overflow:hidden}
+.screen .play{width:84px;height:84px;border-radius:50%;background:var(--orange);display:grid;place-items:center}
+.screen .cap{position:absolute;left:18px;bottom:14px;right:18px;font-weight:600;font-size:15px}
+.screen .cap b{display:block;font-family:'Saira Condensed',sans-serif;font-size:26px}
+.chap{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.chap button{width:100%;display:flex;gap:16px;align-items:baseline;min-height:56px;padding:12px 4px;background:none;border:0;border-bottom:1px solid var(--line);color:inherit;font:inherit;text-align:left;cursor:pointer;transition:background .2s}
+.chap button[aria-pressed=true]{background:var(--card);box-shadow:inset 4px 0 0 var(--orange)}
+.chap .t{font-family:'Saira Condensed',sans-serif;font-weight:800;font-size:20px;width:3.2em;flex:none;color:var(--blue)}
+:root[data-theme=dark] .chap .t{color:#8fa6ff}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .chap .t{color:#8fa6ff}}
+.small{font-size:14px;color:var(--mute)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:640px;margin-top:20px}
+th,td{padding:12px 10px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+th{font-size:14px;color:var(--mute);font-weight:600}
+td{font-variant-numeric:tabular-nums;font-size:17px}
+tr.tot td{font-weight:600;border-bottom:2px solid var(--ink)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.list{list-style:none;margin:18px 0 0;padding:0;border-top:2px solid var(--ink)}
+.list li{display:flex;gap:18px;padding:14px 0;border-bottom:1px solid var(--line)}
+.list .when{font-family:'Saira Condensed',sans-serif;font-weight:800;font-size:20px;width:5.5em;flex:none;white-space:nowrap}
+.contact{background:var(--card);border-radius:16px;padding:24px}
+.contact .btn{border-color:var(--ink);margin-top:16px}
+footer{background:var(--blue);color:var(--chalk)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-between;align-items:center}
+footer p{margin:0;max-width:640px}
+@media(max-width:860px){.hero .wrap,.reel,.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.meas{grid-template-columns:repeat(2,minmax(0,1fr))}.meas div:nth-child(3){border-left:0;padding-left:0}.meas div:nth-child(n+3){border-top:2px solid rgba(255,255,255,.2)}}
+@media(max-width:600px){.screen .play{width:54px;height:54px;transform:translateY(-34px)}.screen .play svg{width:24px;height:24px}.screen .cap{font-size:13px;left:14px;bottom:10px}.screen .cap b{font-size:20px}}
+@media(prefers-reduced-motion:reduce){.chap button{transition:none}}
+</style>
+</head>
+<body>
+<div class="note">Sample page by Blake Criscuolo. The athlete, stats and events are made up, to show what a recruiting profile can look like.</div>
+
+<section class="hero band">
+<div class="wrap">
+<div>
+<div class="jersey">#3 · Point guard · Sample Club 17U</div>
+<h1>Jordan Ellis</h1>
+<p class="meta">Class of 2028 · Nashville area</p>
+<div class="meas">
+<div><span class="num">6'2"</span><small>Height</small></div>
+<div><span class="num">175</span><small>Weight (lb)</small></div>
+<div><span class="num">6'5"</span><small>Wingspan</small></div>
+<div><span class="num">3.6</span><small>GPA</small></div>
+</div>
+<div class="btns">
+<a class="btn solid" href="#reel">Watch highlights</a>
+<a class="btn" href="#contact">Contact the program</a>
+</div>
+</div>
+<figure class="chart" style="margin:0">
+<svg id="court" viewBox="0 0 500 440" role="img" aria-labelledby="ct"><title id="ct">Shot chart: made and missed shots from the summer circuit, on a half court</title></svg>
+<figcaption class="legend"><span><i class="dot" style="background:var(--orange)"></i>Made</span><span><i class="dot" style="border:2px solid #fff"></i>Missed</span><span id="pct"></span></figcaption>
+</figure>
+</div>
+</section>
+
+<section class="band" id="reel">
+<div class="wrap">
+<h2>Highlight reel</h2>
+<div class="reel">
+<div class="screen" id="screen"><div class="play" aria-hidden="true"><svg width="34" height="34" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z" fill="#1a0d00"/></svg></div><div class="cap"><b id="capT">Full reel · 1:38</b><span id="capS">On a real profile, the athlete's YouTube or Hudl reel plays here.</span></div></div>
+<div>
+<ul class="chap" id="chap"></ul>
+<p class="small">Chapters let a coach jump straight to what they're scouting for.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band" style="background:var(--card)">
+<div class="wrap">
+<h2>Season stats</h2>
+<div class="scroll"><table>
+<thead><tr><th>Season</th><th>Games</th><th>Points</th><th>Assists</th><th>Rebounds</th><th>Steals</th><th>3-pt %</th><th>FT %</th></tr></thead>
+<tbody id="stats"></tbody>
+</table></div>
+<p class="small">Points, assists, rebounds and steals are per game.</p>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap two">
+<div>
+<h2>Where to see him play</h2>
+<ul class="list" id="events"></ul>
+<h2 style="margin-top:44px">What coaches notice</h2>
+<ul class="list">
+<li>Runs pick-and-roll with patience and finds the roller or the corner shooter.</li>
+<li>Pull-up three off the dribble, going left or right.</li>
+<li>Picks up full court and keeps his man in front.</li>
+</ul>
+</div>
+<div id="contact">
+<h2>Recruiting contact</h2>
+<div class="contact" style="margin-top:18px">
+<p style="margin:0"><b>Sample Club 17U, head coach</b></p>
+<p style="margin:6px 0 0" class="small">College coaches contact the program, never the athlete directly. The program shares transcripts, film and the family's contact details when the family agrees.</p>
+<a class="btn" href="#contact">Email the head coach</a>
+<p class="small" style="margin:12px 0 0">On a real profile, this button opens an email to the program.</p>
+</div>
+</div>
+</div>
+</section>
+
+<footer class="band">
+<div class="wrap">
+<p><b>Want pages like this for your players?</b> I build recruiting profiles, highlight reels, team websites and athlete apps for youth programs around Nashville. Every project starts with a free demo.</p>
+<p>Blake Criscuolo<br>BlakeCriscuolo52@gmail.com</p>
+</div>
+</footer>
+
+<script>
+{
+const chapters=[["0:00","Pull-up threes"],["0:24","Pick-and-roll reads"],["0:51","Full-court defense"],["1:12","Transition finishes"]];
+const chap=document.getElementById('chap');
+chap.innerHTML=chapters.map((c,i)=>`<li><button type="button" data-i="${i}" aria-pressed="false"><span class="t">${c[0]}</span><span>${c[1]}</span></button></li>`).join('');
+chap.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+  for(const x of chap.querySelectorAll('button'))x.setAttribute('aria-pressed',x===b?'true':'false');
+  const c=chapters[+b.dataset.i];document.getElementById('capT').textContent=c[1]+' · from '+c[0];
+  document.getElementById('capS').textContent='A real reel would jump to this moment.';});
+
+const stats=[["Spring 2026 circuit",12,"14.6","4.8","3.1","1.9","38%","81%"],["Summer 2026 circuit",15,"16.2","5.3","3.4","2.2","40%","84%"]];
+document.getElementById('stats').innerHTML=stats.map(r=>`<tr>${r.map(v=>`<td>${v}</td>`).join('')}</tr>`).join('')+
+  `<tr class="tot"><td>Both circuits</td><td>27</td><td>15.5</td><td>5.1</td><td>3.3</td><td>2.1</td><td>39%</td><td>83%</td></tr>`;
+
+const events=[["Apr 2027","Spring live period, sample event"],["May 2027","Regional showcase, sample event"],["Jul 2027","Summer circuit finals, sample event"]];
+document.getElementById('events').innerHTML=events.map(e=>`<li><span class="when">${e[0]}</span><span>${e[1]}</span></li>`).join('');
+
+/* half court, 50 ft wide x 44 ft deep, 10 px per foot, basket at (250,52) */
+const svg=document.getElementById('court');
+const L='rgba(255,255,255,.55)';
+let g=`<rect x="0" y="0" width="500" height="440" fill="none" stroke="${L}" stroke-width="3"/>
+<rect x="170" y="0" width="160" height="190" fill="rgba(255,255,255,.06)" stroke="${L}" stroke-width="3"/>
+<circle cx="250" cy="190" r="60" fill="none" stroke="${L}" stroke-width="3"/>
+<line x1="30" y1="0" x2="30" y2="140" stroke="${L}" stroke-width="3"/><line x1="470" y1="0" x2="470" y2="140" stroke="${L}" stroke-width="3"/>
+<path d="M30 140 A237.5 237.5 0 0 0 470 140" fill="none" stroke="${L}" stroke-width="3"/>
+<line x1="220" y1="40" x2="280" y2="40" stroke="#fff" stroke-width="4"/><circle cx="250" cy="52" r="9" fill="none" stroke="var(--orange)" stroke-width="3"/>
+<path d="M190 440 A60 60 0 0 1 310 440" fill="none" stroke="${L}" stroke-width="3"/>`;
+let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+const zones=[[250,90,40,0.62,34],[250,170,55,0.46,30],[120,200,50,0.41,22],[380,200,50,0.43,22],[55,60,22,0.42,16],[445,60,22,0.40,16],[250,300,70,0.39,40],[140,320,50,0.37,17],[360,320,50,0.38,17]];
+let made=0,total=0;
+for(const [cx,cy,r,p,n] of zones){for(let i=0;i<n;i++){const a=rnd()*6.283,d=Math.sqrt(rnd())*r;
+  const x=Math.max(8,Math.min(492,cx+Math.cos(a)*d)),y=Math.max(12,Math.min(432,cy+Math.sin(a)*d));const m=rnd()<p;total++;if(m)made++;
+  g+=m?`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="6" fill="#ff7a1a"/>`:`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="5" fill="none" stroke="#fff" stroke-width="2" opacity=".8"/>`;}}
+svg.innerHTML=g;
+document.getElementById('pct').textContent=`Summer 2026: ${made} of ${total} shots made (${Math.round(made/total*100)}%)`;
+}
+</script>
+</body>
+</html>
