@@ -5,7 +5,7 @@ Everything is saved in your project on the branch `claude/high-ticket-offer-disc
 ## Do these first (about 45 minutes)
 
 1. **Change the password you pasted in chat** (Google account settings). It's saved in the chat history.
-2. **Fill in the mailing address, then send Day 1's five emails** from BlakeCriscuolo52@gmail.com, between 8 and 10am: `outreach/overnight/first-emails.md`, emails 1–5. Every email ends with a `[MAILING ADDRESS: ...]` line; US anti-spam law requires a real postal address there (a P.O. box or a parent's business address, never your home). Decide it with a parent before the first send. Then open each email's "Check" links. The research tools couldn't load program websites overnight, so you have to confirm each detail before it goes out.
+2. ~~Send Day 1~~ **Done Dec 8:** emails 1–5 went out from BlakeCriscuolo52@gmail.com and are logged in `outreach/tracker.csv`. **Next:** Day 2 (emails 6–10) on Wednesday, Dec 9, between 8 and 10am, using the same mailing address you used for Day 1. Open each email's "Check" links first; the research tools couldn't load program websites overnight. Follow up on Day 1 on **Fri, Dec 11**, and again on **Thu, Dec 17** if there's still no reply (templates in `outreach-kit.md`, section 4). Ask me to make each day's emails into Gmail drafts.
 3. **Email the Tennessee State Soccer Association** about attending their annual meeting, by Dec 10. Search results say registration closes **Dec 17**; confirm it on their site. The draft is at the bottom of `first-emails.md`.
 4. **Set up Instagram** (`marketing/instagram/README.md`). Use the green profile picture, then post the first 3 posts from `marketing/instagram-launch-plan.md`. Coaches will tap your profile when your emails land.
 5. **Message Cameron** for written OK to use their name, quote and app screenshots publicly. The site already shows the quote, so get this done.
@@ -48,11 +48,11 @@ Everything is saved in your project on the branch `claude/high-ticket-offer-disc
 - **Hold off on a Google Business Profile.** Google wants businesses that meet customers in person. Details are in `marketing/google-business-profile.md`.
 
 ## Decisions for you
-1. **Mailing address in cold emails (needed before the first send).** US anti-spam law (CAN-SPAM) requires commercial emails to include a physical mailing address and a way to opt out. Every draft has the opt-out line and a placeholder for the address. The safe options are a P.O. box (about $5–$10 a month) or a parent's business address. Don't use your home address.
+1. **Mailing address:** decided for Day 1. Use the same one in every email from now on. If it's your home address, switch to a P.O. box (about $5–$10 a month) or a parent's business address before Day 2.
 2. **Which payment setup** (with a parent): Stripe with the parent as owner is the simplest.
 3. **Own domain:** about $10–$20 a year for blakecriscuolo.com or similar. With it, your emails can link to a real site instead of a private Claude page.
 
 ## Notes
 - Both sample pages are private until you share them from their page on claude.ai (Share button). Share them before you put the links in emails.
 - No pull request was opened.
-- **Day 1's five emails are already drafts in BlakeCriscuolo52@gmail.com** (made Dec 8, about 12:50 UTC). Fill in the mailing-address line in each one before you send. Ask me to turn the next day's emails into drafts the same way.
+- **Day 1 is sent** (Dec 8, confirmed in Gmail Sent, mailing address filled in). Ask me each morning to turn that day's emails into drafts in BlakeCriscuolo52@gmail.com.
