@@ -1,0 +1,17 @@
+# Overnight shift: progress log (Dec 8–9, 2026)
+
+Blake is asleep. Do not send emails (drafts only). Do not create a PR. Push to claude/high-ticket-offer-discovery-cd9i9c.
+
+## Work items
+- [ ] A. Verify contacts for the 20 existing prospects → outreach/overnight/contacts-existing.md (agent running)
+- [ ] B. 20–25 new prospects → prospects/new-prospects-2026-12.md (agent running)
+- [ ] C. Market and timing research → research/market-and-timing.md (agent running)
+- [ ] D. Business setup and marketing kit → business/, marketing/ (agent running)
+- [ ] E. Portfolio site: FAQ section, and other clear improvements (me)
+- [ ] F. Personalized first emails for every verified contact → outreach/overnight/emails/ (after A and B)
+- [ ] G. Update tracker.csv with the new prospects and contacts (after A and B)
+- [ ] H. Fact-check pass on agent outputs (spot-check sources, remove anything unverifiable)
+- [ ] I. MORNING.md summary for Blake, then commit and push
+
+## Log
+- 04:10Z: started agents A–D.
