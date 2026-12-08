@@ -22,3 +22,5 @@ Blake is asleep. Do not send emails (drafts only). Do not create a PR. Push to c
 - 04:45Z: wrote emails 13–15; tracker updated; started agent to fill contact gaps for the new prospects.
 - 04:50Z: C done. Monthly Plan copy now names its contents (site v1796703408-54ca). Spot-checked the Tempo merger (confirmed by Murfreesboro Pulse).
 - 05:00Z: D done. Fixed the launch checklist testimonial line (ask every client; no Google reviews from founding clients). Made Cameron references gender-neutral.
+- 05:20Z: TSSA inquiry email added. Sample recruiting profile built and published (https://claude.ai/artifact/KXQazUvwUhsdEZTVumKwdi, source samples/recruiting-profile/). Blake asked for Instagram name/bio/pfp: done → marketing/instagram/.
+- Waiting on: contacts-gap agent → prospects/new-prospects-contacts.md, then write emails for new verified contacts, then H (fact-check) and I (MORNING.md).
