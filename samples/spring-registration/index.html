@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sample Spring Registration</title>
+<meta name="claude:search" content="A sample spring registration page for a made-up youth rec soccer league. Parents see the deadline countdown, find their child's age group from a birthdate, check the season dates on a drawing of a soccer field, and see fees and fields. Bright pitch green with yellow, like a league's season flyer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800&family=Archivo+Black&display=swap" rel="stylesheet">
+<style>
+/* VOICE: warm and clear for busy parents; every answer one glance away.
+   IDEA: the season flyer a rec league tapes to the concession stand, made into a page.
+   PICTURE: an overhead soccer pitch with the season's key dates marked from kickoff to the final whistle.
+   COLOUR and TYPE: pitch green field, white lines, sunny yellow accent; Archivo Black for headlines, Archivo for text.
+   LAYOUT: deadline and register button first, then the age-group finder, the season on the pitch, fees, fields, questions. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1a12);--ink:light-dark(#10241a,#eaf3ec);--mute:light-dark(#4c5f54,#a7bcae);--line:light-dark(#dbe6de,#24392c);--card:light-dark(#f1f7f2,#14261b);--pitch:#1f7a3d;--sun:#ffd23f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,.big{font-family:'Archivo Black',Archivo,sans-serif;font-weight:400;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,3.6vw,44px)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.note{background:var(--sun);color:#2a2100;font-size:14px;font-weight:600;padding:10px max(5vw,16px);text-align:center}
+.hero{background:var(--pitch);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.league{font-weight:600;font-size:18px;opacity:.9}
+h1{font-size:clamp(44px,6.4vw,84px);margin:8px 0 18px}
+.count{display:flex;flex-wrap:wrap;gap:10px 28px;align-items:baseline;border-top:2px solid rgba(255,255,255,.35);border-bottom:2px solid rgba(255,255,255,.35);padding:14px 0}
+.count .big{font-size:clamp(48px,6vw,72px);color:var(--sun)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:12px;font-weight:600;text-decoration:none;border:2px solid #fff;font-size:18px}
+.btn.solid{background:var(--sun);border-color:var(--sun);color:#2a2100}
+.fine{font-size:14px;opacity:.85;margin-top:12px}
+.finder{background:#fff;color:#10241a;border-radius:20px;padding:clamp(20px,3vw,32px);box-shadow:0 18px 40px rgba(0,0,0,.18)}
+.finder h2{font-size:28px}
+.finder label{display:block;font-weight:600;margin:18px 0 6px}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+select,input{font:inherit;font-size:17px;min-height:48px;padding:0 12px;border:2px solid #b9cbbf;border-radius:10px;background:#fff;color:#10241a}
+select{flex:1 1 140px}input{flex:1 1 110px;width:110px}
+.result{margin-top:20px;padding:18px;border-radius:14px;background:#eef7f0;min-height:96px}
+.result .big{font-size:44px;color:var(--pitch)}
+.result p{margin:4px 0 0}
+.pitchfig{position:relative;margin-top:24px;background:var(--pitch);border-radius:20px;padding:14px}
+.pitchfig svg{display:block;width:100%;height:auto}
+.dates{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;border-top:2px solid var(--ink)}
+.dates li{padding:14px 14px 14px 0;border-bottom:1px solid var(--line)}
+.dates b{display:block;font-family:'Archivo Black',sans-serif;font-weight:400;font-size:20px;white-space:nowrap}
+.dates span{color:var(--mute);font-size:15px}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+table{border-collapse:collapse;width:100%;margin-top:18px}
+td,th{padding:12px 0;border-bottom:1px solid var(--line);text-align:left}
+td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+th{font-size:14px;color:var(--mute);font-weight:600}
+.card{background:var(--card);border-radius:16px;padding:20px;margin-top:18px}
+details{border-top:1px solid var(--line)}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:16px 0;font-weight:600;font-size:18px;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:'+';font-family:'Archivo Black',sans-serif;font-size:24px;line-height:1;transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:0 0 18px;color:var(--mute)}
+footer{background:var(--pitch);color:#fff}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-between;align-items:center}
+footer p{margin:0;max-width:640px}
+@media(max-width:860px){.hero .wrap,.cols{grid-template-columns:minmax(0,1fr)}.dates{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.btn{flex:1 1 100%}}
+@media(prefers-reduced-motion:reduce){summary::after{transition:none}}
+</style>
+</head>
+<body>
+<div class="note">Sample page by Blake Criscuolo. The league, dates, fees and fields are made up, to show what a registration page can look like.</div>
+
+<section class="hero band">
+<div class="wrap">
+<div>
+<div class="league">Northside Youth Soccer · Recreational league · Ages 4–14</div>
+<h1>Spring 2027 registration is open</h1>
+<div class="count"><span class="big" id="days">–</span><span id="daysLabel">days left to register. Registration closes Feb 15.</span></div>
+<div class="btns">
+<a class="btn solid" href="#register">Register now</a>
+<a class="btn" href="#finder">Find my child's age group</a>
+</div>
+<p class="fine" id="register">On a real page, Register goes straight to the league's own sign-up (TeamSnap, LeagueApps, SportsEngine or whatever it already uses). Nothing changes for the league.</p>
+</div>
+<div class="finder" id="finder">
+<h2>Which age group is my child in?</h2>
+<p style="margin:6px 0 0;color:#4c5f54">Groups run on the school-style season year, August 1, 2026 to July 31, 2027.</p>
+<label for="m">Child's birth month and year</label>
+<div class="row">
+<select id="m" aria-label="Birth month"></select>
+<input id="y" type="number" inputmode="numeric" min="2008" max="2024" placeholder="Year" aria-label="Birth year">
+</div>
+<div class="result" aria-live="polite" id="res"><p>Pick a month and type a year to see the age group.</p></div>
+</div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+<h2>The season, start to finish</h2>
+<figure class="pitchfig" style="margin-left:0;margin-right:0">
+<svg id="pitch" viewBox="0 0 1000 420" role="img" aria-labelledby="pt"><title id="pt">A soccer field seen from above, with the season's key dates marked from left to right</title></svg>
+</figure>
+<ul class="dates" id="dates"></ul>
+</div>
+</section>
+
+<section class="band" style="background:var(--card)">
+<div class="wrap cols">
+<div>
+<h2>Fees</h2>
+<table>
+<thead><tr><th>Age group</th><th class="n">Fee</th></tr></thead>
+<tbody id="fees"></tbody>
+</table>
+<div class="card"><b>Need help with the fee?</b><p style="margin:6px 0 0;color:var(--mute)">Scholarships cover part or all of the fee. Ask when you register. Every request stays private.</p></div>
+</div>
+<div>
+<h2>Where we play</h2>
+<table>
+<thead><tr><th>Field</th><th>Who plays there</th></tr></thead>
+<tbody id="fields"></tbody>
+</table>
+<div class="card"><b>Rain or lightning?</b><p style="margin:6px 0 0;color:var(--mute)">Field status updates here and by text by 7am on game days.</p></div>
+</div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap cols">
+<h2>Questions parents ask</h2>
+<div id="faq"></div>
+</div>
+</section>
+
+<footer class="band">
+<div class="wrap">
+<p><b>Want a page like this before your registration opens?</b> I build registration pages, websites, athlete apps and highlight videos for youth programs around Nashville, live in about 4 days. Every project starts with a free demo.</p>
+<p>Blake Criscuolo<br>BlakeCriscuolo52@gmail.com</p>
+</div>
+</footer>
+
+<script>
+{
+/* countdown to the (sample) Feb 15, 2027 deadline, using the viewer's local date */
+const now=new Date();const today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+const close=new Date(2027,1,15);const d=Math.round((close-today)/86400000);
+const days=document.getElementById('days'),lab=document.getElementById('daysLabel');
+if(d>1){days.textContent=d;}else if(d===1){days.textContent='1';lab.textContent='day left to register. Registration closes Feb 15.';}
+else if(d===0){days.textContent='Today';lab.textContent='is the last day to register.';}
+else{days.textContent='Closed';lab.textContent='Spring registration closed Feb 15. Fall opens in June.';}
+
+/* age-group finder: season year Aug 1, 2026 – Jul 31, 2027; U-number = 2028 minus the season-adjusted birth year */
+const months=['January','February','March','April','May','June','July','August','September','October','November','December'];
+const m=document.getElementById('m'),y=document.getElementById('y'),res=document.getElementById('res');
+m.innerHTML='<option value="">Month</option>'+months.map((x,i)=>`<option value="${i}">${x}</option>`).join('');
+try{const s=JSON.parse(localStorage.getItem('nys-finder')||'{}');if(s.m!=null)m.value=s.m;if(s.y)y.value=s.y;}catch(e){}
+function show(){
+  const mi=m.value,yr=parseInt(y.value,10);
+  try{localStorage.setItem('nys-finder',JSON.stringify({m:mi,y:y.value}))}catch(e){}
+  if(mi===''||!yr){res.innerHTML='<p>Pick a month and type a year to see the age group.</p>';return;}
+  const adj=yr+(+mi>=7?1:0);const u=2028-adj;
+  const p=document.createElement('p');
+  if(u<5){res.innerHTML='';p.textContent='Too young for this season. Our youngest group, U5, starts with children born August 2022 to July 2023.';res.append(p);return;}
+  if(u>14){res.innerHTML='';p.textContent='Our rec league runs through U14. Ask us about the high school division.';res.append(p);return;}
+  const from=`August ${adj-1}`,to=`July ${adj}`;
+  res.innerHTML=`<div class="big">U${u}</div>`;
+  p.textContent=`Children born ${from} to ${to} play in U${u} this spring. Fee: ${fee(u)}.`;res.append(p);
+}
+m.addEventListener('change',show);y.addEventListener('input',show);show();
+
+const fees=[["U5 – U6",95],["U7 – U8",115],["U9 – U10",135],["U11 – U14",150]];
+function fee(u){const f=u<=6?fees[0]:u<=8?fees[1]:u<=10?fees[2]:fees[3];return '$'+f[1];}
+document.getElementById('fees').innerHTML=fees.map(f=>`<tr><td>${f[0]}</td><td class="n">$${f[1]}</td></tr>`).join('');
+document.getElementById('fields').innerHTML=[["Maple Park, fields 1–4","U5 – U8"],["Creekside Complex","U9 – U10"],["North High School stadium","U11 – U14"]].map(f=>`<tr><td>${f[0]}</td><td>${f[1]}</td></tr>`).join('');
+
+const dates=[["Dec 8","Registration opens"],["Feb 15","Registration closes"],["Mar 1","Teams and coaches announced"],["Mar 13","Opening day"],["May 15","Last games and party"]];
+document.getElementById('dates').innerHTML=dates.map(x=>`<li><b>${x[0]}</b><span>${x[1]}</span></li>`).join('');
+
+const faq=[["Does my child need to try out?","No. Every child who registers gets a team. Rec soccer is about playing, learning and having fun."],
+["Can my kids play on the same team as a friend?","Add one buddy request when you register. We honor it when we can, but can't promise it."],
+["What do they need?","Shin guards, a ball in their size and a water bottle. Jerseys come with registration."],
+["Can I coach?","Yes, please. Volunteer coaches get free training and a background check, and their child's fee is waived."]];
+document.getElementById('faq').innerHTML=faq.map(q=>`<details><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join('');
+
+/* pitch drawing */
+const L='rgba(255,255,255,.8)';
+let g=`<rect x="10" y="10" width="980" height="400" fill="none" stroke="${L}" stroke-width="4"/>`;
+for(let i=0;i<10;i++)g+=`<rect x="${10+i*98}" y="12" width="49" height="396" fill="rgba(255,255,255,.05)"/>`;
+g+=`<line x1="500" y1="10" x2="500" y2="410" stroke="${L}" stroke-width="4"/><circle cx="500" cy="210" r="62" fill="none" stroke="${L}" stroke-width="4"/>
+<rect x="10" y="110" width="120" height="200" fill="none" stroke="${L}" stroke-width="4"/><rect x="870" y="110" width="120" height="200" fill="none" stroke="${L}" stroke-width="4"/>
+<rect x="10" y="165" width="44" height="90" fill="none" stroke="${L}" stroke-width="4"/><rect x="946" y="165" width="44" height="90" fill="none" stroke="${L}" stroke-width="4"/>`;
+const xs=[70,300,500,700,930];
+g+=`<line x1="70" y1="210" x2="930" y2="210" stroke="#ffd23f" stroke-width="6" stroke-dasharray="2 14" stroke-linecap="round"/>`;
+dates.forEach((x,i)=>{const X=xs[i],up=i%2===0;
+  g+=`<circle cx="${X}" cy="210" r="16" fill="#ffd23f"/>
+  <line x1="${X}" y1="${up?194:226}" x2="${X}" y2="${up?104:316}" stroke="#ffd23f" stroke-width="3"/>
+  <text x="${X}" y="${up?92:350}" text-anchor="${i===0?'start':i===4?'end':'middle'}" font-family="Archivo Black, sans-serif" font-size="30" fill="#fff" stroke="#1f7a3d" stroke-width="12" paint-order="stroke" stroke-linejoin="round">${x[0]}</text>`;});
+document.getElementById('pitch').innerHTML=g;
+}
+</script>
+</body>
+</html>

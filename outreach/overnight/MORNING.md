@@ -25,6 +25,7 @@ Everything is saved in your project on the branch `claude/high-ticket-offer-disc
 | Case study of the app redesign | `marketing/case-study-athlete-app.md` |
 | Follow-up, closing, referral and testimonial scripts | `marketing/referral-and-followup-scripts.md` |
 | Sample recruiting profile page (made-up player, labeled as a sample) | https://claude.ai/artifact/KXQazUvwUhsdEZTVumKwdi · source in `samples/recruiting-profile/` |
+| Sample spring registration page for a made-up rec soccer league: deadline countdown, age-group finder for the new Aug–Jul groups, season dates, fees. Show it to rec leagues (Stones River, One Goal, Gallatin) as "yours in 4 days" | https://claude.ai/artifact/8AkzAPGqcqh7anG1UJHerX · source in `samples/spring-registration/` |
 | Your site as plain HTML, ready for your own domain | `site-static/` (instructions in its README) |
 
 ## Changes to your website
@@ -51,5 +52,6 @@ Everything is saved in your project on the branch `claude/high-ticket-offer-disc
 3. **Own domain:** about $10–$20 a year for blakecriscuolo.com or similar. With it, your emails can link to a real site instead of a private Claude page.
 
 ## Notes
+- Both sample pages are private until you share them from their page on claude.ai (Share button). Share them before you put the links in emails.
 - No pull request was opened.
 - The Gmail account connected to Claude is nashdesign615. Once you've switched the connector to BlakeCriscuolo52, a new session can turn these emails into Gmail drafts for you.
