@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Travel basketball club</title>
+<script>
+/* =====================================================================
+   EDIT THIS BLOCK ONLY. Everything on the page is drawn from PROGRAM.
+   - Keep the quotes and commas. Dates are "YYYY-MM-DD", times like "6:00 PM".
+   - Colors are hex codes. Text color is picked for you so it stays readable.
+   - registrationUrl = the club's EXISTING tryout or registration link.
+   - players[]: sample cards only. A real player goes here only after the club
+     confirms in writing that it has the parent's permission. First name + last
+     initial, no school + town + age together, never personal contact details.
+   ===================================================================== */
+const PROGRAM = {
+  name: "Summit Elite Basketball",
+  shortName: "Summit Elite",
+  initials: "SE",                  // 1 to 3 letters for the ball logo
+  city: "Nashville",
+  state: "TN",
+  tagline: "Travel basketball for boys and girls in 3rd through 11th grade. Real skill work all week, real competition on the weekend.",
+
+  primaryColor: "#C1121F",
+  accentColor: "#0B132B",
+
+  season: "Spring 2027",
+  registrationUrl: "https://example.com/summit-elite-tryouts",
+  registrationPlatform: "SportsEngine",
+  registerLabel: "Sign up for tryouts",
+  countdownTo: "2027-01-10",        // first tryout day
+  countdownLabel: "until spring tryouts",
+  afterCountdown: "Tryouts are done for this season. Ask about open roster spots.",
+
+  email: "info@example.com",
+  phone: "(615) 555-0119",
+  gym: { name: "Summit Athletic Center", address: "400 Court Street, Nashville, TN" },
+  social: [ { label: "Instagram", url: "https://instagram.com/" }, { label: "X", url: "https://x.com/" } ],
+  orgLine: "A youth travel basketball club. Teams play in regional and national circuit events.",
+  sampleNotice: "Sample page for Summit Elite Basketball. Teams, dates, fees, coaches and the player card are placeholders until the club sends the real ones.",
+
+  tryouts: [
+    { group: "Girls, 4th to 8th grade", date: "2027-01-10", time: "1:00 to 2:30 PM" },
+    { group: "Boys, 3rd to 6th grade",  date: "2027-01-10", time: "3:00 to 4:30 PM" },
+    { group: "Boys, 7th to 8th grade",  date: "2027-01-11", time: "1:00 to 2:30 PM" },
+    { group: "Boys and girls, 9th to 11th grade", date: "2027-01-11", time: "3:00 to 5:00 PM" }
+  ],
+  tryoutFee: "$25, paid at sign-up",
+  bring: "Gym shoes, a water bottle and a reversible practice jersey if you have one. Arrive 20 minutes early to check in.",
+
+  teams: {
+    Boys: [
+      { label: "10U", grade: "4th grade", level: "Regional", practice: "Mon and Wed, 6:00", fee: "$950" },
+      { label: "12U", grade: "6th grade", level: "Regional", practice: "Mon and Wed, 6:00", fee: "$1,050" },
+      { label: "14U", grade: "8th grade", level: "Circuit", practice: "Tue and Thu, 6:30", fee: "$1,400" },
+      { label: "16U", grade: "10th grade", level: "Circuit", practice: "Tue and Thu, 7:30", fee: "$1,650" },
+      { label: "17U", grade: "11th grade", level: "Exposure", practice: "Tue and Thu, 7:30", fee: "$1,850" }
+    ],
+    Girls: [
+      { label: "11U", grade: "5th grade", level: "Regional", practice: "Mon and Wed, 5:00", fee: "$950" },
+      { label: "13U", grade: "7th grade", level: "Regional", practice: "Mon and Wed, 5:00", fee: "$1,050" },
+      { label: "15U", grade: "9th grade", level: "Circuit", practice: "Tue and Thu, 5:30", fee: "$1,500" },
+      { label: "17U", grade: "11th grade", level: "Exposure", practice: "Tue and Thu, 5:30", fee: "$1,850" }
+    ]
+  },
+  feeNote: "Fees include two uniforms, practice gear and entry to every event. Travel and hotels are paid by families. Payment plans are available.",
+
+  events: [
+    { start: "2027-03-13", end: "2027-03-14", name: "Music City Tip-Off", city: "Nashville, TN", teams: "All teams" },
+    { start: "2027-03-27", end: "2027-03-28", name: "Southern Spring Classic", city: "Chattanooga, TN", teams: "12U and up" },
+    { start: "2027-04-16", end: "2027-04-18", name: "Bluegrass Shootout", city: "Louisville, KY", teams: "14U to 17U", exposure: true },
+    { start: "2027-05-08", end: "2027-05-09", name: "Volunteer State Invitational", city: "Knoxville, TN", teams: "All teams" },
+    { start: "2027-06-04", end: "2027-06-06", name: "Summer Showcase", city: "Atlanta, GA", teams: "16U and 17U", exposure: true }
+  ],
+
+  players: [
+    { name: "Sample Player", number: "23", position: "Point guard", classOf: "2028", height: "5'11\"", team: "16U Boys",
+      stats: [ ["PPG", "14.2"], ["APG", "6.1"], ["RPG", "3.8"], ["3P%", "38"] ],
+      note: "Shown only with a parent's written OK. College coaches contact the club director, never the player." }
+  ],
+
+  highlight: {
+    title: "Spring circuit recap",
+    caption: "Team highlights from the season, cut for social and for families.",
+    youtubeId: ""   // only a video the club sent you and has permission to post
+  },
+
+  coaches: [
+    { name: "Coach Ray T.",   role: "Club director, 17U boys", bio: "Former college guard. Handles every recruiting call so players can focus on playing." },
+    { name: "Coach Nia W.",   role: "Girls director, 15U and 17U", bio: "Coached high school varsity for eight years and runs the club's summer skills camp." },
+    { name: "Coach Devon P.", role: "Player development", bio: "Leads the Saturday shooting and ball-handling sessions for every team." }
+  ],
+
+  faq: [
+    { q: "What's the difference between Regional, Circuit and Exposure?", a: "Regional teams play events within a few hours of Nashville. Circuit teams travel farther for tougher events. Exposure teams play events college coaches attend." },
+    { q: "If my child doesn't make a team, what then?", a: "Every player who tries out gets a spot in our Saturday development program, and many make a team the next season." },
+    { q: "How much travel is there?", a: "Four to six weekend events a spring. Younger teams stay mostly in Tennessee. We post the full schedule before you pay." },
+    { q: "Who talks to college coaches?", a: "Only the club director. Players and families are never contacted directly through this site." }
+  ],
+
+  builtBy: "Blake Criscuolo"
+};
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* Summit kit: sharp, editorial, court lines and scoreboard numbers. Colors come from PROGRAM via JS. */
+:root{
+  --p:#C1121F;--p-ink:#fff;--a:#0B132B;--a-ink:#fff;--p-text:#C1121F;--a-text:#0B132B;--night:#0b0f1a;--p-on-night:#ff6b6b;--btn-edge:transparent;
+  --ink:#0f131c;--mute:#4d5464;--line:#dde0e6;--wash:#f3f4f7;
+  --fd:'Big Shoulders Display','Arial Narrow','Roboto Condensed',sans-serif;
+  --fb:'Manrope',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 var(--fb);overflow-x:clip;-webkit-text-size-adjust:100%}
+h1,h2,h3{font-family:var(--fd);font-weight:900;line-height:.95;margin:0;text-wrap:balance}
+h2{font-size:clamp(44px,6vw,80px);letter-spacing:-.005em}
+h3{font-size:30px;font-weight:800}
+p{margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.wrap{max-width:1280px;margin:0 auto;padding:0 20px}
+.sec{padding:clamp(60px,8vw,112px) 0}
+.lede{font-size:19px;color:var(--mute);max-width:34em;margin-top:16px}
+.sample{background:var(--wash);color:var(--ink);font-size:14px;padding:8px 20px;text-align:center;border-bottom:1px solid var(--line)}
+.sample[hidden]{display:none}
+
+.top{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:4px 18px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--fd);font-weight:900;font-size:26px;min-height:48px;margin-right:auto}
+.brand svg{width:38px;height:38px;flex:0 0 auto}
+.nav{display:flex;overflow-x:auto;scrollbar-width:none}
+.nav::-webkit-scrollbar{display:none}
+.nav a{flex:0 0 auto;text-decoration:none;font-weight:700;font-size:16px;padding:0 12px;min-height:44px;display:inline-flex;align-items:center}
+.nav a:hover{color:var(--p-text)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;background:var(--p);color:var(--p-ink);font-weight:800;text-decoration:none;border:2px solid var(--btn-edge);white-space:nowrap}
+.btn:hover{background:var(--a);color:var(--a-ink)}
+.top .btn{min-height:44px;padding:0 18px;font-size:16px}
+@media(max-width:760px){.nav{order:3;flex:1 1 100%;margin:0 -10px 4px}}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);min-height:min(78vh,760px)}
+.slab{background:var(--p);color:var(--p-ink);position:relative;overflow:hidden;display:grid;place-items:center;padding:40px}
+.slab .court{position:absolute;inset:0;width:100%;height:100%}
+.slab .ball{position:relative;width:min(300px,70%)}
+.slab .ball svg{width:100%;height:auto;display:block}
+.slab .ph{position:absolute;left:20px;bottom:16px;font-weight:700;font-size:14px;background:rgba(0,0,0,.45);color:#fff;padding:4px 10px}
+.copy{padding:clamp(36px,6vw,88px) clamp(20px,5vw,72px);display:flex;flex-direction:column;justify-content:center}
+.copy .where{font-weight:700;color:var(--p-text)}
+.copy h1{font-size:clamp(64px,9vw,148px);line-height:.86;margin:10px 0 22px;text-transform:uppercase}
+.copy .tagline{font-size:20px;max-width:30em;color:var(--mute)}
+.clock{display:flex;align-items:stretch;gap:0;margin-top:32px;border:2px solid var(--ink);width:max-content;max-width:100%}
+.clock div{padding:10px 18px;border-left:2px solid var(--ink);text-align:center}
+.clock div:first-child{border-left:0}
+.clock b{display:block;font-family:var(--fd);font-weight:900;font-size:52px;line-height:1;font-variant-numeric:tabular-nums}
+.clock span{font-size:13px;font-weight:700;color:var(--mute)}
+.clock p{padding:10px 18px;align-self:center;font-weight:700;border-left:2px solid var(--ink);max-width:14em;line-height:1.3}
+.clock.done p{border-left:0}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:28px}
+.cta .btn{font-size:19px;min-height:58px;padding:0 34px}
+.cta small{font-size:15px;color:var(--mute);max-width:22em}
+@media(max-width:900px){.hero{grid-template-columns:1fr;min-height:0}.slab{min-height:220px;padding:28px}.slab .ball{width:150px}}
+@media(max-width:520px){.clock{width:100%}.clock div{flex:1;padding:10px 8px}.clock b{font-size:44px}.clock p{display:none}.cta .btn{width:100%}}
+
+/* tryouts: tickets */
+.tryouts{background:var(--wash)}
+.tix{display:grid;gap:14px;margin-top:36px}
+.tick{display:grid;grid-template-columns:120px minmax(0,1fr) auto;align-items:center;gap:8px 24px;background:#fff;border-left:8px solid var(--p);padding:18px 24px;position:relative}
+.tick::after{content:"";position:absolute;right:190px;top:10px;bottom:10px;border-left:2px dashed var(--line)}
+.tick .dt{font-family:var(--fd);font-weight:900;font-size:40px;line-height:.9;text-transform:uppercase}
+.tick .dt small{display:block;font-family:var(--fb);font-size:14px;font-weight:700;color:var(--mute);text-transform:none;margin-top:4px}
+.tick b{font-size:20px;display:block;line-height:1.3}
+.tick .gym{color:var(--mute)}
+.tick .time{width:166px;text-align:right;font-weight:800;white-space:nowrap}
+.tinfo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 48px;margin-top:32px}
+.tinfo h3{font-size:26px;margin-bottom:6px}
+@media(max-width:700px){.tick{grid-template-columns:minmax(0,1fr) auto;padding:16px 18px}.tick::after{display:none}.tick .time{grid-row:1;grid-column:2;width:auto}.tick>div:nth-child(2){grid-column:1/-1}.tick .dt{font-size:34px}.tinfo{grid-template-columns:1fr}}
+
+/* teams */
+.thead{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between;align-items:end}
+.switch{display:inline-flex;border:2px solid var(--ink)}
+.switch button{font:inherit;font-weight:800;font-size:17px;min-height:48px;padding:0 26px;background:#fff;color:var(--ink);border:0;cursor:pointer}
+.switch button[aria-pressed=true]{background:var(--a);color:var(--a-ink)}
+.switch button:focus-visible{outline:3px solid var(--p-text);outline-offset:2px;position:relative;z-index:1}
+.roster{list-style:none;margin:32px 0 0;padding:0;border-top:3px solid var(--ink)}
+.roster li{display:grid;grid-template-columns:170px minmax(0,1fr) 150px 120px;gap:4px 28px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line)}
+.roster .lab{font-family:var(--fd);font-weight:900;font-size:64px;line-height:.9;color:var(--p-text)}
+.roster .gr{font-weight:800;font-size:19px}
+.roster .pr{color:var(--mute);font-size:15px}
+.lvl{font-weight:800;font-size:14px;padding:4px 10px;border:2px solid var(--ink);justify-self:start}
+.lvl.Exposure{background:var(--a);color:var(--a-ink);border-color:var(--a)}
+.roster .fee{font-family:var(--fd);font-weight:800;font-size:32px;text-align:right}
+.feenote{margin-top:20px;color:var(--mute);max-width:46em}
+@media(max-width:760px){.roster li{grid-template-columns:84px minmax(0,1fr) auto;gap:6px 14px;align-items:start}.roster .lab{font-size:46px;grid-row:1/3;grid-column:1}.roster li>div{grid-column:2;grid-row:1}.roster .lvl{grid-column:2;grid-row:2}.roster .fee{grid-row:1;grid-column:3;font-size:26px}}
+
+/* events */
+.events{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
+.events li{display:grid;grid-template-columns:150px minmax(0,1fr);gap:18px;padding:20px 0;border-top:2px solid var(--ink)}
+.events .when{white-space:nowrap;font-family:var(--fd);font-weight:900;font-size:32px;line-height:.95;text-transform:uppercase}
+.events .when small{display:block;font-family:var(--fb);font-size:14px;font-weight:700;color:var(--mute);text-transform:none;margin-top:4px}
+.events b{font-size:20px;display:block;line-height:1.25}
+.events div span{color:var(--mute);font-size:15px;display:block}
+.events .ex{display:inline-block;margin-top:8px;background:var(--p);color:var(--p-ink);font-size:13px;font-weight:800;padding:2px 8px}
+.events li.past{opacity:.5}
+@media(max-width:760px){.events{grid-template-columns:1fr}.events li{grid-template-columns:118px minmax(0,1fr);gap:14px}.events .when{font-size:27px}}
+
+/* player profiles */
+.players{background:var(--night);color:#fff}
+.players .lede{color:#c6cbd8}
+.pgrid{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,1fr);gap:24px;margin-top:40px}
+.card{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.2fr);background:#fff;color:var(--ink);overflow:hidden}
+.card .pic{background:var(--p);color:var(--p-ink);position:relative;min-height:340px;display:flex;align-items:flex-end;justify-content:center;overflow:hidden}
+.card .pic .num{position:absolute;top:8px;left:18px;font-family:var(--fd);font-weight:900;font-size:150px;line-height:1;opacity:.95}
+.card .pic svg{width:78%;height:auto;display:block;position:relative;opacity:.3}
+.card .pic .ph{position:absolute;right:12px;bottom:12px;background:rgba(0,0,0,.55);color:#fff;font-size:13px;font-weight:700;padding:3px 9px}
+.card .info{padding:26px 28px;display:flex;flex-direction:column;gap:14px}
+.card h3{font-size:46px}
+.card .pos{font-weight:700;color:var(--p-text)}
+.meas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+.meas div{padding:10px 0 10px 12px;border-left:1px solid var(--line)}
+.meas div:first-child{border-left:0;padding-left:0}
+.meas b{display:block;font-family:var(--fd);font-weight:900;font-size:30px;line-height:1}
+.meas span,.stats span{font-size:13px;font-weight:700;color:var(--mute)}
+.stats{display:grid;grid-template-columns:repeat(var(--n,4),minmax(0,1fr));gap:8px}
+.stats div{background:var(--wash);padding:10px 12px}
+.stats b{display:block;font-family:var(--fd);font-weight:900;font-size:34px;line-height:1;color:var(--a-text)}
+.card .privacy{font-size:14px;color:var(--mute);border-left:4px solid var(--p);padding-left:12px}
+.card .btn{align-self:flex-start;background:var(--a);color:var(--a-ink);border-color:var(--btn-edge-a)}
+.card .btn:hover{background:var(--p);color:var(--p-ink)}
+.empty{border:2px dashed #4a5165;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:10px;padding:28px;color:#c6cbd8;min-height:160px}
+.empty b{font-family:var(--fd);font-weight:900;font-size:60px;line-height:1;color:#fff}
+.stack{display:grid;gap:24px}
+@media(max-width:980px){.pgrid{grid-template-columns:1fr}.stack{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.card{grid-template-columns:1fr}.card .pic{min-height:220px}.card .pic{justify-content:flex-end}.card .pic svg{width:46%;margin-right:8%}.card .pic .num{font-size:110px}.card h3{font-size:40px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stack{grid-template-columns:1fr}.card .btn{align-self:stretch;white-space:normal;text-align:center}}
+
+/* highlights */
+.hl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:32px 56px;align-items:center}
+.screen{position:relative;aspect-ratio:16/9;background:var(--a);overflow:hidden}
+.screen svg.lines{position:absolute;inset:0;width:100%;height:100%}
+.screen .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:92px;height:92px;border-radius:50%;background:var(--p);display:grid;place-items:center;border:3px solid #fff}
+.screen .play svg{width:34px;height:34px;margin-left:5px}
+.screen .lab{position:absolute;left:16px;bottom:14px;background:rgba(0,0,0,.6);color:#fff;font-weight:700;font-size:15px;padding:4px 10px}
+.screen iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.hl .t{font-family:var(--fd);font-weight:800;font-size:32px;line-height:1.05;margin-top:18px}
+@media(max-width:860px){.hl{grid-template-columns:1fr}}
+
+/* coaches */
+.coaches{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:40px;border-top:3px solid var(--ink)}
+.coach{padding:24px 28px 24px 0}
+.coach+.coach{padding-left:28px;border-left:1px solid var(--line)}
+.coach .ini{font-family:var(--fd);font-weight:900;font-size:84px;line-height:1;color:transparent;-webkit-text-stroke:2px var(--p-text)}
+.coach h3{margin-top:10px}
+.coach .role{font-weight:700;color:var(--p-text);margin:4px 0 8px}
+.coach p:last-child{color:var(--mute)}
+@media(max-width:860px){.coaches{grid-template-columns:1fr}.coach,.coach+.coach{padding:22px 0;border-left:0;border-bottom:1px solid var(--line)}}
+
+/* faq */
+.faq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;margin-top:32px}
+details{border-top:2px solid var(--ink);align-self:start}
+summary{cursor:pointer;list-style:none;padding:18px 0;font-weight:800;font-size:19px;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:var(--fd);font-weight:900;font-size:32px;line-height:.8;color:var(--p-text);transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 0 20px;color:var(--mute)}
+@media(max-width:760px){.faq{grid-template-columns:1fr}}
+
+/* contact + footer */
+.contact{background:var(--a);color:var(--a-ink)}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px 56px;align-items:end}
+.contact p{margin-top:10px;font-size:18px}
+.contact a:not(.btn){font-weight:700}
+.contact .btn{margin-top:24px;border-color:var(--btn-edge-c)}
+.contact .btn:hover{background:var(--p);filter:brightness(1.1)}
+.contact :focus-visible{outline-color:var(--a-ink)}
+.contact small{display:block;margin-top:10px;font-size:15px;opacity:.85}
+@media(max-width:760px){.contact .wrap{grid-template-columns:1fr}.contact .btn{width:100%}}
+footer{background:#fff;color:var(--ink);padding:36px 0 24px;border-top:6px solid var(--p)}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 32px}
+footer .fb{display:flex;align-items:center;gap:12px;font-family:var(--fd);font-weight:900;font-size:28px}
+footer .fb svg{width:46px;height:46px}
+footer nav{display:flex;flex-wrap:wrap}
+footer nav a{min-height:44px;padding:0 10px;display:inline-flex;align-items:center;font-weight:700}
+.demo{flex:1 1 100%;font-size:13px;color:var(--mute);border-top:1px solid var(--line);padding-top:14px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::after{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<p class="sample" id="sample" hidden></p>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" id="brand"></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#tryouts">Tryouts</a><a href="#teams">Teams</a><a href="#schedule">Schedule</a><a href="#players">Players</a><a href="#coaches">Coaches</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="btn reg" href="#">Tryouts</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" aria-labelledby="h1">
+  <div class="slab" role="img" aria-label="Placeholder for your team photo">
+    <svg class="court" viewBox="0 0 500 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-opacity=".18" stroke-width="4">
+      <rect x="170" y="0" width="160" height="230"/><circle cx="250" cy="230" r="80"/><path d="M40 0 V120 A210 210 0 0 0 460 120 V0"/><circle cx="250" cy="600" r="80"/><line x1="0" y1="600" x2="500" y2="600"/></g></svg>
+    <div class="ball" id="ballBig"></div>
+    <span class="ph">Your team photo</span>
+  </div>
+  <div class="copy">
+    <p class="where" id="where"></p>
+    <h1 id="h1"></h1>
+    <p class="tagline" id="tagline"></p>
+    <div class="clock" id="clock" aria-live="off"></div>
+    <div class="cta"><a class="btn reg" id="heroReg" href="#"></a><small class="regnote"></small></div>
+  </div>
+</section>
+
+<section class="sec tryouts" id="tryouts" aria-labelledby="trH">
+  <div class="wrap">
+    <h2 id="trH">Tryouts</h2>
+    <p class="lede" id="trLede"></p>
+    <div class="tix" id="tix"></div>
+    <div class="tinfo"><div><h3>What to bring</h3><p id="bring"></p></div><div><h3>Cost</h3><p id="tfee"></p></div></div>
+  </div>
+</section>
+
+<section class="sec" id="teams" aria-labelledby="tmH">
+  <div class="wrap">
+    <div class="thead">
+      <div><h2 id="tmH">Teams</h2><p class="lede" id="tmLede"></p></div>
+      <div class="switch" role="group" aria-label="Show teams" id="switch"></div>
+    </div>
+    <ul class="roster" id="roster" aria-live="polite"></ul>
+    <p class="feenote" id="feeNote"></p>
+  </div>
+</section>
+
+<section class="sec" id="schedule" aria-labelledby="scH" style="padding-top:0">
+  <div class="wrap">
+    <h2 id="scH">Event schedule</h2>
+    <p class="lede" id="scLede"></p>
+    <ul class="events" id="events"></ul>
+  </div>
+</section>
+
+<section class="sec players" id="players" aria-labelledby="plH">
+  <div class="wrap">
+    <h2 id="plH">Player profiles</h2>
+    <p class="lede">High school players get a recruiting card the club can send to college coaches: measurables, stats and a highlight reel in one link. Every card needs a parent's written OK first.</p>
+    <div class="pgrid">
+      <div id="cards"></div>
+      <div class="stack">
+        <div class="empty"><b>+</b><span>Your next player profile</span></div>
+        <div class="empty"><b>+</b><span>Each profile gets its own highlight reel</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="highlights" aria-labelledby="hlH">
+  <div class="wrap hl">
+    <div><h2 id="hlH">Highlights</h2><p class="t" id="hlTitle"></p><p class="lede" id="hlCap"></p></div>
+    <div class="screen" id="video"></div>
+  </div>
+</section>
+
+<section class="sec" id="coaches" aria-labelledby="coH" style="padding-top:0">
+  <div class="wrap">
+    <h2 id="coH">Coaches</h2>
+    <div class="coaches" id="coachList"></div>
+  </div>
+</section>
+
+<section class="sec" id="faq" aria-labelledby="faqH" style="padding-top:0">
+  <div class="wrap">
+    <h2 id="faqH">Questions families ask</h2>
+    <div class="faq" id="faqList"></div>
+  </div>
+</section>
+
+<section class="sec contact" id="contact" aria-labelledby="ctH">
+  <div class="wrap">
+    <div>
+      <h2 id="ctH">Talk to the club</h2>
+      <p id="ctInfo"></p>
+      <a class="btn reg" id="finalReg" href="#"></a>
+      <small class="regnote"></small>
+    </div>
+    <div id="gymInfo"></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fb" id="footBrand"></div>
+    <nav aria-label="Footer" id="footNav"></nav>
+    <p class="demo" id="demo"></p>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const P = PROGRAM;
+
+  /* ---------- color helpers: keep text readable whatever colors are chosen ---------- */
+  const norm = (h, fb) => { let s = String(h || '').trim().replace('#', ''); if (/^[0-9a-f]{3}$/i.test(s)) s = s.split('').map(c => c + c).join(''); return /^[0-9a-f]{6}$/i.test(s) ? '#' + s.toLowerCase() : fb; };
+  const rgb = h => { const n = parseInt(h.slice(1), 16); return [(n >> 16) & 255, (n >> 8) & 255, n & 255]; };
+  const hex = a => '#' + a.map(v => Math.round(Math.max(0, Math.min(255, v))).toString(16).padStart(2, '0')).join('');
+  const lum = h => { const c = rgb(h).map(v => { v /= 255; return v <= .03928 ? v / 12.92 : Math.pow((v + .055) / 1.055, 2.4); }); return .2126 * c[0] + .7152 * c[1] + .0722 * c[2]; };
+  const contrast = (a, b) => { const x = lum(a), y = lum(b); return (Math.max(x, y) + .05) / (Math.min(x, y) + .05); };
+  const mix = (a, b, t) => { const x = rgb(a), y = rgb(b); return hex(x.map((v, i) => v + (y[i] - v) * t)); };
+  const DARK = '#0f131c';
+  const ink = bg => contrast(bg, '#ffffff') >= contrast(bg, DARK) ? '#ffffff' : DARK;
+  const push = (c, bg, ratio) => { const to = lum(bg) > .3 ? '#000000' : '#ffffff'; let t = 0, out = c; while (contrast(out, bg) < ratio && t < 1) { t += .04; out = mix(c, to, t); } return out; };
+  const textOn = (bg, ...cands) => cands.find(c => contrast(c, bg) >= 4.5) || push(cands[0], bg, 4.5);
+
+  const p = norm(P.primaryColor, '#c1121f'), a = norm(P.accentColor, '#0b132b');
+  let night = mix(lum(a) <= lum(p) ? a : p, '#05070d', .5); while (contrast(night, '#ffffff') < 13) night = mix(night, '#000000', .2);
+  const vars = {
+    '--p': p, '--p-ink': ink(p), '--a': a, '--a-ink': ink(a), '--night': night,
+    '--p-text': textOn('#ffffff', p, a, DARK),
+    '--a-text': textOn('#f3f4f7', a, p, DARK),
+    '--btn-edge': contrast(p, '#ffffff') < 1.7 ? DARK : 'transparent',
+    '--btn-edge-a': contrast(a, '#ffffff') < 1.7 ? DARK : 'transparent',
+    '--btn-edge-c': contrast(p, a) < 1.7 ? ink(a) : 'transparent'
+  };
+  for (const k in vars) document.documentElement.style.setProperty(k, vars[k]);
+
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const $ = id => document.getElementById(id);
+  const day = iso => { const [y, m, d] = String(iso).split('-').map(Number); return new Date(y, (m || 1) - 1, d || 1); };
+  const fmt = (iso, o) => day(iso).toLocaleDateString('en-US', o || { month: 'short', day: 'numeric' });
+  const now0 = new Date(); const today = new Date(now0.getFullYear(), now0.getMonth(), now0.getDate());
+  const daysTo = iso => Math.round((day(iso) - today) / 864e5);
+  const ini = esc(String(P.initials || P.name.split(/\s+/).map(w => w[0]).join('')).slice(0, 3).toUpperCase());
+
+  /* logo: a ball with the initials */
+  const ball = (fill, line, txt) => {
+    const fs = [0, 52, 42, 32][ini.length] || 32;
+    return `<svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" fill="${fill}" stroke="${line}" stroke-width="4"/>
+      <g fill="none" stroke="${line}" stroke-width="3" opacity=".55"><path d="M50 4v92M4 50h92"/><path d="M18 17c14 14 14 52 0 66M82 17c-14 14-14 52 0 66"/></g>
+      <text x="50" y="${50 + fs * .35}" text-anchor="middle" font-family="Big Shoulders Display, Arial Narrow, sans-serif" font-weight="900" font-size="${fs}" fill="${txt}" stroke="${fill}" stroke-width="5" paint-order="stroke">${ini}</text></svg>`;
+  };
+
+  document.title = `${P.name} | Travel basketball in ${P.city}`;
+  if (P.sampleNotice) { $('sample').textContent = P.sampleNotice; $('sample').hidden = false; }
+  $('brand').innerHTML = ball(p, vars['--p-ink'], vars['--p-ink']) + `<span>${esc(P.shortName)}</span>`;
+  $('ballBig').innerHTML = ball(p, vars['--p-ink'], vars['--p-ink']);
+  $('where').textContent = `Travel basketball · ${P.city}, ${P.state} · ${P.season}`;
+  $('h1').textContent = P.name;
+  $('tagline').textContent = P.tagline;
+  document.querySelectorAll('.reg').forEach(el => { el.href = P.registrationUrl; el.target = '_blank'; el.rel = 'noopener'; });
+  $('heroReg').textContent = P.registerLabel; $('finalReg').textContent = P.registerLabel;
+  document.querySelectorAll('.regnote').forEach(el => el.textContent = `Sign-up stays on ${P.registrationPlatform}, same as always. Opens in a new tab.`);
+
+  // scoreboard clock to tryouts
+  const tick = () => {
+    const ms = day(P.countdownTo) - new Date();
+    if (ms <= 0) { $('clock').className = 'clock done'; $('clock').innerHTML = `<p>${esc(P.afterCountdown)}</p>`; return; }
+    const d = Math.floor(ms / 864e5), h = Math.floor(ms / 36e5) % 24, m = Math.floor(ms / 6e4) % 60;
+    $('clock').innerHTML = `<div><b>${d}</b><span>days</span></div><div><b>${String(h).padStart(2, '0')}</b><span>hours</span></div><div><b>${String(m).padStart(2, '0')}</b><span>min</span></div><p>${esc(P.countdownLabel)}</p>`;
+  };
+  tick(); setInterval(tick, 30000);
+
+  // tryouts
+  $('trLede').textContent = `${P.season} tryouts at ${P.gym.name}. Pick the session for your player's grade this school year.`;
+  $('tix').innerHTML = P.tryouts.map(t => `<div class="tick"><span class="dt">${fmt(t.date)}<small>${fmt(t.date, { weekday: 'long' })}</small></span>
+      <div><b>${esc(t.group)}</b><span class="gym">${esc(P.gym.name)}</span></div><span class="time">${esc(t.time)}</span></div>`).join('');
+  $('bring').textContent = P.bring; $('tfee').textContent = P.tryoutFee;
+
+  // teams with a boys/girls switch
+  const groups = Object.keys(P.teams);
+  $('tmLede').textContent = `${groups.map(g => P.teams[g].length + ' ' + g.toLowerCase()).join(' and ')} teams for ${P.season}. Levels describe how far teams travel.`;
+  const showTeams = g => {
+    $('switch').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.g === g));
+    $('roster').innerHTML = P.teams[g].map(t => `<li><span class="lab">${esc(t.label)}</span><div><span class="gr">${esc(g)}, ${esc(t.grade)}</span><div class="pr">Practice ${esc(t.practice)}</div></div>
+        <span class="lvl ${esc(t.level)}">${esc(t.level)}</span><span class="fee">${esc(t.fee)}</span></li>`).join('');
+  };
+  $('switch').innerHTML = groups.map(g => `<button type="button" data-g="${esc(g)}">${esc(g)}</button>`).join('');
+  $('switch').addEventListener('click', e => { const b = e.target.closest('button'); if (b) showTeams(b.dataset.g); });
+  showTeams(groups[0]);
+  $('feeNote').textContent = P.feeNote;
+
+  // events
+  $('scLede').textContent = `Weekend events for the ${P.season} season. Exact game times post the week before each event.`;
+  const range = e => { const s = day(e.start), f = day(e.end || e.start); return s.getMonth() === f.getMonth() ? `${fmt(e.start)}${f > s ? '–' + f.getDate() : ''}` : `${fmt(e.start)}–${fmt(e.end)}`; };
+  $('events').innerHTML = [...P.events].sort((x, y) => day(x.start) - day(y.start)).map(e => `<li class="${daysTo(e.end || e.start) < 0 ? 'past' : ''}">
+      <span class="when">${range(e)}<small>${fmt(e.start, { weekday: 'short' })} to ${fmt(e.end || e.start, { weekday: 'short' })}</small></span>
+      <div><b>${esc(e.name)}</b><span>${esc(e.city)} · ${esc(e.teams)}</span>${e.exposure ? '<span class="ex">College coaches attend</span>' : ''}</div></li>`).join('');
+
+  // player cards: sample only, silhouette not a photo
+  const silhouette = `<svg viewBox="0 0 200 200" aria-hidden="true"><path fill="currentColor" d="M100 22a34 34 0 1 1 0 68a34 34 0 1 1 0-68zM30 200c0-52 30-88 70-88s70 36 70 88z"/></svg>`;
+  $('cards').innerHTML = P.players.map(pl => `<article class="card" aria-label="Sample player profile card">
+      <div class="pic"><span class="num">#${esc(pl.number)}</span>${silhouette}<span class="ph">Player photo, with permission</span></div>
+      <div class="info">
+        <div><h3>${esc(pl.name)}</h3><p class="pos">${esc(pl.position)} · ${esc(pl.team)}</p></div>
+        <div class="meas"><div><b>${esc(pl.height)}</b><span>Height</span></div><div><b>${esc(pl.classOf)}</b><span>Class</span></div><div><b>#${esc(pl.number)}</b><span>Jersey</span></div></div>
+        <div class="stats" style="--n:${pl.stats.length}">${pl.stats.map(s => `<div><b>${esc(s[1])}</b><span>${esc(s[0])}</span></div>`).join('')}</div>
+        <p class="privacy">${esc(pl.note)}</p>
+        <a class="btn" href="mailto:${esc(P.email)}?subject=${encodeURIComponent('Recruiting question: #' + pl.number + ', ' + pl.team)}">Contact the club director</a>
+      </div></article>`).join('');
+
+  // highlights
+  if (P.highlight.youtubeId) $('video').innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(P.highlight.youtubeId)}" title="${esc(P.highlight.title)}" allowfullscreen loading="lazy"></iframe>`;
+  else {
+    $('video').setAttribute('role', 'img'); $('video').setAttribute('aria-label', 'Placeholder for your highlight video');
+    $('video').innerHTML = `<svg class="lines" viewBox="0 0 160 90" preserveAspectRatio="none" aria-hidden="true"><g fill="none" stroke="${vars['--a-ink']}" stroke-opacity=".2" stroke-width=".8">
+      <line x1="80" y1="0" x2="80" y2="90"/><circle cx="80" cy="45" r="11"/><rect x="0" y="31" width="28" height="28"/><rect x="132" y="31" width="28" height="28"/>
+      <path d="M0 8 H10 A40 40 0 0 1 10 82 H0M160 8 H150 A40 40 0 0 0 150 82 H160"/></g></svg>
+      <span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4v16l14-8z" fill="${vars['--p-ink']}"/></svg></span><span class="lab">Your highlight video</span>`;
+  }
+  $('hlTitle').textContent = P.highlight.title; $('hlCap').textContent = P.highlight.caption;
+
+  // coaches
+  const initialsOf = n => n.replace(/^coach\s+/i, '').split(/\s+/).map(w => w[0]).join('').slice(0, 2).toUpperCase();
+  $('coachList').innerHTML = P.coaches.map(c => `<div class="coach"><div class="ini" aria-hidden="true">${esc(initialsOf(c.name))}</div><h3>${esc(c.name)}</h3><p class="role">${esc(c.role)}</p><p>${esc(c.bio)}</p></div>`).join('');
+
+  $('faqList').innerHTML = P.faq.map(f => `<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('');
+
+  $('ctInfo').innerHTML = `Email <a href="mailto:${esc(P.email)}">${esc(P.email)}</a> or call <a href="tel:${esc(P.phone.replace(/[^0-9+]/g, ''))}">${esc(P.phone)}</a>. ${esc(P.orgLine)}`;
+  $('gymInfo').innerHTML = `<h3>Home gym</h3><p>${esc(P.gym.name)}<br><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(P.gym.address)}" target="_blank" rel="noopener">${esc(P.gym.address)}</a></p>`;
+
+  $('footBrand').innerHTML = ball(p, vars['--p-ink'], vars['--p-ink']) + `<span>${esc(P.name)}</span>`;
+  $('footNav').innerHTML = `<a href="${esc(P.registrationUrl)}" target="_blank" rel="noopener">Tryouts</a><a href="#schedule">Schedule</a><a href="#contact">Contact</a>` +
+    P.social.map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a>`).join('');
+  $('demo').textContent = `Demo for ${P.name} · built by ${P.builtBy}`;
+  // shrink very long names so the big headings never run off the screen
+  const fit = el => { el.style.fontSize = ''; let s = parseFloat(getComputedStyle(el).fontSize), n = 0; while (el.scrollWidth > el.clientWidth + 1 && s > 28 && n++ < 40) { s *= .94; el.style.fontSize = s + 'px'; } };
+  const fitAll = () => document.querySelectorAll('h1, h2').forEach(fit);
+  fitAll(); if (document.fonts) document.fonts.ready.then(fitAll); addEventListener('resize', fitAll);
+})();
+</script>
+</body>
+</html>
