@@ -71,11 +71,11 @@ How to fill the templates:
    - "Only with families' permission" goes on any mention of kids' video or photos.
    - **Never** imply past sports clients, mention age, quote prices in a first email, or say a site is broken, dated or slow.
    - Vary the opener and subject so no two emails read like a template.
-   - Add each new program to `outreach/tracker.csv` (with source) before 6. **Limit:** Blake chose **15 first emails a weekday** (Dec 9; his Gmail account is over 2 years old). Safety rules still apply:
+   - Add each new program to `outreach/tracker.csv` (with source) before sending.
+6. **Limit:** Blake chose **15 first emails a weekday** (Dec 9; his Gmail account is over 2 years old). Safety rules still apply:
    - If the bounce rate goes over 5%, or Gmail shows any warning or sending limit, drop back to 5 a day and tell Blake.
    - If 3 or more coaches are waiting on demos at once, hold new first emails (keep sending follow-ups) until Blake has caught up, and tell him.
    - Follow-ups and polite "no" replies don't count toward the limit, but never send more than 40 messages in one run. Pause a few seconds between sends.
-n sends.
 
 ## 3b. Instagram DMs (Blake sends them by hand)
 
