@@ -32,3 +32,4 @@ Blake is asleep. Do not send emails (drafts only). Do not create a PR. Push to c
 - Dec 8: Blake sent Day 1 (emails 1–5); confirmed in Gmail Sent. CORRECTION Dec 9: the placeholder was deleted rather than filled in, so Day 1 went out without a mailing address. Tracker updated; follow-ups due Dec 11 and Dec 17.
 - Dec 9: Day 2 (emails 6–10) made into Gmail drafts. Cameron's OK recorded. Venmo @BlakeCriscuolo and Cash App $BlakeCriscuolo added to the How-to-pay block; PayPal still needs an email or link.
 - Dec 9: Daily outreach task created (weekdays 9:40 CT, first run Dec 9). Address saved in the task prompt only.
+- Dec 9: Instagram posts 1–4 designed; invoice template; 3 demo starter kits (demo-kits/).
