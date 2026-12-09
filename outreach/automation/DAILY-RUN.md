@@ -63,7 +63,13 @@ How to fill the templates:
 3. **Check Gmail Sent** for that address. If Blake already sent it by hand, don't send it again; log it as sent with the date found. Delete any leftover Gmail draft for that program after sending (`delete_draft`).
 4. **Send** with the body exactly as written, except replace the `[MAILING ADDRESS: ...]` line with the address from the task prompt.
 5. **When the written list runs out** (or a day has fewer than the daily limit), top up with new programs:
-   - Youth basketball, football (tackle, flag, 7v7) and soccer within about an hour of Nashville.
+   - Youth basketball, football (tackle, flag, 7v7) and soccer. Blake OK'd going beyond Nashville (Dec 9). Search in this order and move outward only when the closer ring runs dry:
+     1. Within about an hour of Nashville.
+     2. The rest of Tennessee: Knoxville, Chattanooga, Memphis, Jackson, the Tri-Cities and the towns around them.
+     3. Nearby states: Kentucky (Bowling Green, Louisville, Lexington), Alabama (Huntsville, Birmingham), northern Georgia and Atlanta's suburbs.
+     4. Anywhere in the US.
+   - Fix the location wording for anyone outside Middle Tennessee. Never say "here in Nashville", "around Nashville" or "Middle Tennessee" to them. Say "I'm Blake Criscuolo, a web and video designer based in Nashville," and add once: "I work remotely, so everything happens by email and a shared link." Don't pretend to be local.
+   - Record the state in the tracker's `city` column (for example "Huntsville, AL").
    - Use web search. Skip anything already in `outreach/tracker.csv`, `prospects/*.md` or `sent-log.csv`.
    - The program must show current activity: a 2026–27 season, tryouts or registration in a search result dated 2026 or later.
    - The email address must come from the program's own page or official social profile, as quoted in a search result. Never a coach's personal email or phone, never a guessed address. Record the source URL.
