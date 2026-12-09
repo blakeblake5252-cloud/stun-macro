@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Invoice</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* EDIT ONLY THE INVOICE OBJECT IN THE SCRIPT AT THE BOTTOM. */
+@page{size:Letter;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Figtree,Arial,sans-serif;color:#0D1F18;background:#fff;font-size:14px;line-height:1.45}
+.page{width:8.5in;min-height:11in;padding:.7in .75in;position:relative}
+header{display:flex;justify-content:space-between;align-items:flex-start;border-bottom:4px solid #0D1F18;padding-bottom:18px}
+.brand{display:flex;gap:14px;align-items:center}
+.mono{width:54px;height:54px;border-radius:50%;background:#0F3D2E;color:#F6F7F2;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:26px;display:flex;align-items:center;justify-content:center}
+.brand b{display:block;font-size:18px}
+.brand span{color:#3B4A43;font-size:13px}
+h1{font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:800;font-size:56px;line-height:.9;text-transform:uppercase;text-align:right}
+.meta{text-align:right;margin-top:6px;color:#3B4A43}
+.meta b{color:#0D1F18}
+.parties{display:flex;gap:40px;margin:26px 0}
+.parties div{flex:1}
+.label{font-weight:700;font-size:12px;color:#3B4A43;margin-bottom:4px}
+table{width:100%;border-collapse:collapse;margin-top:8px}
+th{text-align:left;font-size:12px;color:#3B4A43;font-weight:700;padding:8px 0;border-bottom:2px solid #0D1F18}
+th:last-child,td:last-child{text-align:right;white-space:nowrap;padding-left:24px}
+td{padding:12px 0;border-bottom:1px solid #D5E2DA;vertical-align:top}
+td small{display:block;color:#3B4A43;font-size:12.5px;margin-top:2px}
+.neg{color:#3B4A43}
+.totals{margin-left:auto;width:320px;margin-top:14px}
+.totals div{display:flex;justify-content:space-between;padding:6px 0}
+.due{border-top:3px solid #0D1F18;margin-top:6px;padding-top:10px!important;font-size:20px;font-weight:700}
+.due span:last-child{color:#0D1F18;background:#FF6A1F;padding:2px 10px;border-radius:6px}
+.pay{margin-top:30px;background:#F6F7F2;border-left:6px solid #FF6A1F;padding:18px 22px;border-radius:4px}
+.pay h2{font-size:16px;margin-bottom:8px}
+.pay li{margin:4px 0 4px 18px}
+.notes{margin-top:22px;color:#3B4A43;font-size:12.5px}
+.notes p{margin-top:6px}
+footer{position:absolute;left:.75in;right:.75in;bottom:.55in;font-size:12px;color:#3B4A43;display:flex;justify-content:space-between;border-top:1px solid #D5E2DA;padding-top:10px}
+</style></head><body>
+<div class="page" id="inv"></div>
+<script>
+// ===== EDIT THIS BLOCK FOR EACH INVOICE =====
+const INVOICE = {
+  number: "BC-2027-001",            // BC-year-count. Never reuse a number.
+  issued: "January 12, 2027",
+  due: "January 19, 2027",
+  billTo: ["Riverbend Soccer Club", "Attn: Jordan Lee, Director", "info@riverbendsc.org"],
+  project: "Founding Program Package",
+  items: [
+    { what: "Program Package", detail: "Program website, athlete app and season highlight video, delivered about 4 days after materials and deposit", amount: 3500 },
+    { what: "Founding client price", detail: "One of 3 founding spots, in exchange for an honest testimonial after launch (positive or not)", amount: -2000 },
+  ],
+  // What this invoice asks for now (e.g. a 50% deposit). Leave null to bill the full total.
+  payNow: { label: "Deposit due now (50%)", amount: 750, rest: "Balance of $750 due on launch" },
+  paid: 0,                          // payments already received
+  pay: {
+    stripe: "Use the “Pay invoice” button in the Stripe email (card or bank)",
+    paypal: "[PayPal email or paypal.me link]",
+    venmo: "@BlakeCriscuolo",
+    cashapp: "$BlakeCriscuolo",
+  },
+  notes: [
+    "Work starts when the deposit and the materials from the intake questionnaire arrive.",
+    "Terms follow the signed project agreement.",
+  ],
+};
+// ===== END OF EDIT BLOCK =====
+
+const $ = n => (n < 0 ? "−$" : "$") + Math.abs(n).toLocaleString("en-US", { minimumFractionDigits: 2 });
+const total = INVOICE.items.reduce((s, i) => s + i.amount, 0);
+const now = INVOICE.payNow ? INVOICE.payNow.amount : total - INVOICE.paid;
+const p = INVOICE.pay;
+document.getElementById("inv").innerHTML = `
+<header>
+  <div class="brand"><div class="mono">BC</div><div><b>Blake Criscuolo</b><span>Websites, athlete apps and highlight videos for youth sports<br>BlakeCriscuolo52@gmail.com · @builtbyblakec</span></div></div>
+  <div><h1>Invoice</h1><div class="meta">No. <b>${INVOICE.number}</b><br>Issued ${INVOICE.issued}<br>Due <b>${INVOICE.due}</b></div></div>
+</header>
+<div class="parties">
+  <div><div class="label">Bill to</div>${INVOICE.billTo.join("<br>")}</div>
+  <div><div class="label">Project</div>${INVOICE.project}</div>
+</div>
+<table><thead><tr><th>Description</th><th>Amount</th></tr></thead><tbody>
+${INVOICE.items.map(i => `<tr><td>${i.what}<small>${i.detail}</small></td><td class="${i.amount < 0 ? "neg" : ""}">${$(i.amount)}</td></tr>`).join("")}
+</tbody></table>
+<div class="totals">
+  <div><span>Project total</span><span>${$(total)}</span></div>
+  ${INVOICE.paid ? `<div><span>Paid so far</span><span>−${$(INVOICE.paid).slice(1)}</span></div>` : ""}
+  ${INVOICE.payNow ? `<div><span>${INVOICE.payNow.rest}</span><span></span></div>` : ""}
+  <div class="due"><span>${INVOICE.payNow ? INVOICE.payNow.label : "Amount due"}</span><span>${$(now)}</span></div>
+</div>
+<div class="pay"><h2>How to pay</h2><ul>
+  <li><b>Card or bank transfer:</b> ${p.stripe}</li>
+  <li><b>PayPal:</b> ${p.paypal}</li>
+  <li><b>Venmo:</b> ${p.venmo}</li>
+  <li><b>Cash App:</b> ${p.cashapp}</li>
+</ul><p style="margin-top:8px">Please put <b>${INVOICE.number}</b> in the payment note.</p></div>
+<div class="notes">${INVOICE.notes.map(n => `<p>${n}</p>`).join("")}</div>
+<footer><span>Thank you for trusting me with your program.</span><span>${INVOICE.number}</span></footer>`;
+document.title = "Invoice " + INVOICE.number;
+</script>
+</body></html>
