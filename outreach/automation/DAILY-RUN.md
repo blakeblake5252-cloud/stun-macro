@@ -49,7 +49,7 @@ How to fill the templates:
 - Greet the same way the first email did ("Hi Lance," or "Hi there,"), not "Hi Coach" unless the first email used it.
 - Sign every follow-up with the signature block in §4.
 
-## 3. First emails: 5 per weekday
+## 3. First emails: 10 per weekday (raised Dec 9; see the limit in 3.6)
 
 1. **Use the written list first:** `outreach/overnight/first-emails.md`, in day order (Day 2, Day 3, ...). Send only numbered emails under the Day sections.
    - Skip the DMs here; step 3b handles them.
@@ -62,7 +62,7 @@ How to fill the templates:
    - Never add a claim you didn't find in a source.
 3. **Check Gmail Sent** for that address. If Blake already sent it by hand, don't send it again; log it as sent with the date found. Delete any leftover Gmail draft for that program after sending (`delete_draft`).
 4. **Send** with the body exactly as written, except replace the `[MAILING ADDRESS: ...]` line with the address from the task prompt.
-5. **When the written list runs out** (or a day has fewer than 5), top up with new programs:
+5. **When the written list runs out** (or a day has fewer than the daily limit), top up with new programs:
    - Youth basketball, football (tackle, flag, 7v7) and soccer within about an hour of Nashville.
    - Use web search. Skip anything already in `outreach/tracker.csv`, `prospects/*.md` or `sent-log.csv`.
    - The program must show current activity: a 2026–27 season, tryouts or registration in a search result dated 2026 or later.
@@ -72,7 +72,12 @@ How to fill the templates:
    - **Never** imply past sports clients, mention age, quote prices in a first email, or say a site is broken, dated or slow.
    - Vary the opener and subject so no two emails read like a template.
    - Add each new program to `outreach/tracker.csv` (with source) before sending.
-6. **Limit:** at most 5 first emails a day. Follow-ups and polite "no" replies don't count toward the 5, but never more than 15 sends in one run.
+6. **Limit:** Blake's Gmail account is over 2 years old, so the run starts at **10 first emails a weekday**. From **Dec 23**, it goes up to **15**, but only if both of these are true:
+   - fewer than 3% of all sends so far have bounced;
+   - no spam complaints or Gmail warnings have arrived.
+   - If the bounce rate goes over 5%, or Gmail shows any warning or sending limit, drop back to 5 a day and tell Blake.
+   - If 3 or more coaches are waiting on demos at once, hold new first emails (keep sending follow-ups) until Blake has caught up, and tell him.
+   - Follow-ups and polite "no" replies don't count toward the limit, but never send more than 30 messages in one run. Pause a few seconds between sends.
 
 ## 3b. Instagram DMs (Blake sends them by hand)
 
