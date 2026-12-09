@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--field:#0D1F18;--pitch:#0F3D2E;--chalk:#F6F7F2;--line:#FF6A1F;--mint:#A9C2B5;--sage:#D5E2DA}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#333;font-family:Figtree,system-ui,sans-serif}
+.s{width:1080px;height:1350px;position:relative;overflow:hidden;background:var(--field);color:var(--chalk);margin:0 0 40px}
+.stripes{position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.035) 0 2px,transparent 2px 72px)}
+.route{position:absolute;inset:0;pointer-events:none}
+.pad{position:absolute;left:84px;right:84px}
+h1,h2,.big{font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:800;text-transform:uppercase;line-height:.9;letter-spacing:-.005em}
+h1{font-size:150px}
+h2{font-size:118px}
+p.body{font-size:44px;line-height:1.35;font-weight:500;color:var(--sage);max-width:860px}
+.tag{display:inline-block;font-weight:700;font-size:28px;color:var(--field);background:var(--line);padding:10px 20px;border-radius:6px}
+.step{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:44px;color:var(--line)}
+.handle{position:absolute;left:84px;bottom:64px;font-weight:600;font-size:28px;color:var(--mint)}
+.swipe{position:absolute;right:84px;bottom:64px;font-weight:600;font-size:28px;color:var(--mint)}
+.browser{position:absolute;background:#16181c;border-radius:22px;box-shadow:0 40px 80px rgba(0,0,0,.45);overflow:hidden;border:2px solid #2a2e33}
+.browser .bar{height:46px;background:#202328;display:flex;align-items:center;gap:12px;padding-left:22px}
+.browser .bar i{width:14px;height:14px;border-radius:50%;background:#3a3f45;display:block}
+.browser img{display:block;width:100%}
+.crop{position:absolute;border-radius:24px;overflow:hidden;border:2px solid #2a2e33;box-shadow:0 30px 60px rgba(0,0,0,.4);background:#0f1012}
+.crop img{position:absolute;display:block}
+/* quote */
+.q{background:var(--chalk);color:var(--field)}
+.q .stripes{background:repeating-linear-gradient(90deg,rgba(13,31,24,.04) 0 2px,transparent 2px 72px)}
+.qtext{font-size:64px;line-height:1.22;font-weight:600;letter-spacing:-.01em}
+.qmark{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:300px;line-height:.7;color:var(--line)}
+/* phone */
+.phone{position:absolute;width:430px;height:880px;border-radius:64px;background:#08130e;border:3px solid #2c4a3d;padding:20px;box-shadow:0 40px 90px rgba(0,0,0,.45)}
+.screen{width:100%;height:100%;border-radius:46px;background:var(--chalk);overflow:hidden;position:relative;color:var(--field)}
+.nav{height:92px;display:flex;align-items:center;justify-content:space-between;padding:26px 30px 0}
+.logo{width:46px;height:46px;border-radius:50%;background:var(--pitch);color:var(--chalk);font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:22px;display:flex;align-items:center;justify-content:center}
+.burger{width:32px;height:4px;background:var(--field);box-shadow:0 10px 0 var(--field),0 -10px 0 var(--field)}
+.ph-h{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:54px;line-height:.92;text-transform:uppercase;padding:18px 30px 0}
+.ph-p{font-size:19px;line-height:1.35;padding:12px 30px 0;color:#3B4A43}
+.cta{margin:22px 30px 0;height:70px;border-radius:14px;background:var(--line);color:var(--field);font-weight:700;font-size:23px;display:flex;align-items:center;justify-content:center}
+.blk{margin:16px 30px 0;border-radius:14px;background:var(--sage)}
+.row{display:flex;justify-content:space-between;align-items:center;margin:0 30px;padding:14px 0;border-bottom:2px solid #E6EADF;font-size:20px;font-weight:600}
+.row span{font-weight:500;color:#3B4A43}
+.hl{outline:6px solid var(--line);outline-offset:6px;border-radius:14px}
+.num{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:260px;line-height:.8;color:var(--line)}
+</style></head><body>
+
+<!-- ============ POST 2: app redesign carousel ============ -->
+<section class="s" id="p2-1"><div class="stripes"></div>
+  <div class="pad" style="top:96px"><span class="tag">Client work</span></div>
+  <h1 class="pad" style="top:190px;font-size:138px">Redesigning<br>an athlete app<br>in 2 days</h1>
+  <div class="browser" style="left:84px;top:640px;width:1180px;height:540px"><div class="bar"><i></i><i></i><i></i></div><img src="app.png"></div>
+  <div class="swipe" style="color:var(--chalk)">Swipe</div>
+  <svg class="route" viewBox="0 0 1080 1350"><circle cx="96" cy="1286" r="12" fill="none" stroke="#FF6A1F" stroke-width="6"/><path d="M110 1286 H1080" stroke="#FF6A1F" stroke-width="6" fill="none"/></svg>
+</section>
+
+<section class="s" id="p2-2"><div class="stripes"></div>
+  <div class="pad" style="top:120px"><div class="step">The starting point</div></div>
+  <h2 class="pad" style="top:200px">An app.<br>A rough idea.</h2>
+  <p class="body pad" style="top:500px">Cameron Brooks, the founder, had built an athlete performance app and knew roughly how it should look and feel.</p>
+  <p class="body pad" style="top:760px;color:var(--chalk)">The job: turn that idea into a full interface athletes would actually want to open.</p>
+  <svg class="route" viewBox="0 0 1080 1350"><path d="M0 1286 H1080" stroke="#FF6A1F" stroke-width="6" fill="none"/></svg>
+</section>
+
+<section class="s" id="p2-3"><div class="stripes"></div>
+  <div class="pad" style="top:120px"><div class="step">Step 1</div></div>
+  <h2 class="pad" style="top:200px">A free demo<br>came first</h2>
+  <p class="body pad" style="top:500px">Before any money changed hands, I designed a demo so Cameron could see the direction and decide.</p>
+  <p class="body pad" style="top:760px;color:var(--chalk)">No guessing. No paying for something you haven't seen.</p>
+  <svg class="route" viewBox="0 0 1080 1350"><path d="M0 1286 H540" stroke="#FF6A1F" stroke-width="6"/><circle cx="540" cy="1286" r="14" fill="#FF6A1F"/><path d="M554 1286 H1080" stroke="#FF6A1F" stroke-width="6"/></svg>
+</section>
+
+<section class="s" id="p2-4"><div class="stripes"></div>
+  <div class="pad" style="top:120px"><div class="step">Step 2</div></div>
+  <h2 class="pad" style="top:200px">Research<br>real apps</h2>
+  <p class="body pad" style="top:500px">I studied how great apps handle scores, progress and plans, using Mobbin's library of real app screens.</p>
+  <p class="body pad" style="top:760px;color:var(--chalk)">Good design starts with patterns people already understand.</p>
+  <svg class="route" viewBox="0 0 1080 1350"><path d="M0 1286 H540" stroke="#FF6A1F" stroke-width="6"/><circle cx="540" cy="1286" r="14" fill="#FF6A1F"/><path d="M554 1286 H1080" stroke="#FF6A1F" stroke-width="6"/></svg>
+</section>
+
+<section class="s" id="p2-5"><div class="stripes"></div>
+  <div class="pad" style="top:120px"><div class="step">Step 3</div></div>
+  <h2 class="pad" style="top:200px">The full<br>redesign</h2>
+  <p class="body pad" style="top:500px">Every screen rebuilt in Figma, with AI tools doing the repetitive work so the time went into the details.</p>
+  <p class="body pad" style="top:760px;color:var(--chalk)">Clear scores. One color per area. A plan for what to work on next.</p>
+  <svg class="route" viewBox="0 0 1080 1350"><path d="M0 1286 H540" stroke="#FF6A1F" stroke-width="6"/><circle cx="540" cy="1286" r="14" fill="#FF6A1F"/><path d="M554 1286 H1080" stroke="#FF6A1F" stroke-width="6"/></svg>
+</section>
+
+<section class="s" id="p2-6"><div class="stripes"></div>
+  <div class="pad" style="top:120px"><div class="step">The result</div></div>
+  <div class="crop" style="left:84px;top:230px;width:430px;height:600px"><img src="app.png" style="width:1640px;left:-218px;top:-148px"></div>
+  <div class="crop" style="left:546px;top:230px;width:450px;height:600px"><img src="app.png" style="width:1640px;left:-746px;top:-160px"></div>
+  <p class="body pad" style="top:890px;font-size:44px;color:var(--chalk)">One score an athlete understands at a glance, with every area one tap away.</p>
+  <svg class="route" viewBox="0 0 1080 1350"><path d="M0 1286 H1080" stroke="#FF6A1F" stroke-width="6" fill="none"/></svg>
+</section>
+
+<section class="s" id="p2-7"><div class="stripes"></div>
+  <h1 class="pad" style="top:150px;font-size:190px;color:var(--line)">Delivered<br>in 2 days</h1>
+  <p class="pad" style="top:600px;font-size:52px;line-height:1.25;font-weight:600">“Honestly, the whole experience was better than I expected.”</p>
+  <p class="pad" style="top:800px;font-size:32px;color:var(--mint);font-weight:500">Cameron Brooks, founder, athlete performance app</p>
+  <p class="pad" style="top:1000px;font-size:44px;font-weight:700">Want one for your program? DM me “DEMO.”</p>
+  <svg class="route" viewBox="0 0 1080 1350"><path d="M0 1286 H930" stroke="#FF6A1F" stroke-width="6"/><path d="M910 1262 L944 1286 L910 1310" stroke="#FF6A1F" stroke-width="6" fill="none" stroke-linejoin="round"/></svg>
+</section>
+
+<!-- ============ POST 3: testimonial ============ -->
+<section class="s q" id="p3-1"><div class="stripes"></div>
+  <div class="pad qmark" style="top:120px">“</div>
+  <p class="pad qtext" style="top:330px">Honestly, the whole experience was better than I expected. I came in with a rough idea and they turned it into something that looks and feels amazing.</p>
+  <div class="swipe" style="color:#3B4A43">1 / 2</div>
+  <div class="handle" style="color:#3B4A43">@builtbyblakec</div>
+</section>
+<section class="s q" id="p3-2"><div class="stripes"></div>
+  <p class="pad qtext" style="top:150px;font-size:58px">Everything was thoughtfully designed, easy to use, and delivered exactly how I wanted. You can tell real time and effort went into every detail. I’d definitely recommend them to anyone looking to bring an app idea to life.”</p>
+  <div class="pad" style="top:1000px;height:6px;width:120px;background:var(--line)"></div>
+  <p class="pad" style="top:1040px;font-size:40px;font-weight:700">Cameron Brooks</p>
+  <p class="pad" style="top:1100px;font-size:32px;font-weight:500;color:#3B4A43">Founder, athlete performance app</p>
+  <div class="swipe" style="color:#3B4A43">2 / 2</div>
+  <div class="handle" style="color:#3B4A43">@builtbyblakec</div>
+</section>
+
+<!-- ============ POST 4: 6 things ============ -->
+<section class="s" id="p4-1"><div class="stripes"></div>
+  <div class="num pad" style="top:110px;font-size:420px">6</div>
+  <h1 class="pad" style="top:520px;font-size:132px">things every<br>youth program<br>website needs</h1>
+  <div class="handle">@builtbyblakec</div>
+  <div class="swipe" style="color:var(--chalk)">Swipe</div>
+</section>
+
+<template id="phone-tpl"></template>
+<script>
+const items=[
+ {n:1,h:"Registration<br>in one tap",p:"One big button, near the top, straight to the sign-up tool you already use.",hl:"cta"},
+ {n:2,h:"Dates on the<br>home page",p:"Tryouts, season start and deadlines where parents can see them without digging.",hl:"dates"},
+ {n:3,h:"Built for<br>phones first",p:"Parents check from the car and the bleachers. Design for the small screen first.",hl:"phone"},
+ {n:4,h:"Teams and ages,<br>clearly laid out",p:"Who each team is for, what it costs and when it plays, at a glance.",hl:"teams"},
+ {n:5,h:"Contact that<br>works",p:"One email or form that someone actually checks.",hl:"contact"},
+ {n:6,h:"Highlights that<br>show your culture",p:"Video shared with families' permission, using first names or jersey numbers.",hl:"video"}];
+function screen(hl){
+ const H=(k)=>hl===k?' hl':'';
+ return `<div class="screen"><div class="nav"><div class="logo">NS</div><div class="burger"></div></div>
+ <div class="ph-h">Northside<br>Soccer</div>
+ <div class="ph-p">Rec and travel soccer, ages 4 to 14.</div>
+ <div class="cta${H('cta')}">Register for spring</div>
+ <div class="${H('dates')}" style="margin:22px 24px 0;padding:6px">
+  <div class="row" style="margin:0 6px">Spring tryouts <span>Feb 21</span></div>
+  <div class="row" style="margin:0 6px">Registration closes <span>Feb 15</span></div></div>
+ <div class="${H('teams')}" style="margin:18px 24px 0;padding:6px">
+  <div class="row" style="margin:0 6px">U8 · ages 6–7 <span>$95</span></div>
+  <div class="row" style="margin:0 6px">U10 · ages 8–9 <span>$110</span></div></div>
+ <div class="blk${H('video')}" style="height:112px;display:flex;align-items:center;justify-content:center"><svg width="64" height="64" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="#0F3D2E"/><path d="M26 20 L46 32 L26 44Z" fill="#F6F7F2"/></svg></div>
+ <div class="row${H('contact')}" style="border:0;margin:18px 30px 0;padding:14px 10px;font-size:18px">Email us <span>info@northsidesc.org</span></div>
+ </div>`}
+items.forEach((it,i)=>{
+ const s=document.createElement('section');s.className='s';s.id='p4-'+(i+2);
+ const big = it.hl==='phone';
+ s.innerHTML=`<div class="stripes"></div>
+ <div class="num pad" style="top:90px">${it.n}</div>
+ <div class="pad" style="top:330px;width:470px"><h2 style="font-size:80px">${it.h}</h2>
+ <p class="body" style="margin-top:36px;font-size:34px">${it.p}</p></div>
+ <div class="phone${big?' hl':''}" style="left:600px;top:${big?200:250}px;${big?'outline-offset:10px;border-radius:64px':''}">${screen(it.hl)}</div>
+ <div class="handle">@builtbyblakec</div>`;
+ document.getElementById('phone-tpl').before(s);
+});
+</script>
+
+<section class="s" id="p4-8"><div class="stripes"></div>
+  <h1 class="pad" style="top:200px;font-size:160px">Want me<br>to check<br>yours?</h1>
+  <p class="body pad" style="top:760px;color:var(--chalk);font-size:46px">DM me “DEMO” and I’ll build a free demo of what your program’s site could look like.</p>
+  <div class="handle">@builtbyblakec</div>
+  <svg class="route" viewBox="0 0 1080 1350"><circle cx="96" cy="1170" r="12" fill="none" stroke="#FF6A1F" stroke-width="6"/><path d="M110 1170 H930" stroke="#FF6A1F" stroke-width="6"/><path d="M910 1146 L944 1170 L910 1194" stroke="#FF6A1F" stroke-width="6" fill="none" stroke-linejoin="round"/></svg>
+</section>
+
+<!-- ============ POST 1: reel cover ============ -->
+<section class="s" id="p1-cover" style="height:1920px"><div class="stripes"></div>
+  <div class="pad" style="top:0;bottom:0;display:flex;flex-direction:column;justify-content:center;gap:48px">
+    <h1 style="font-size:132px">Your program deserves to look as elite as your athletes</h1>
+    <p class="body" style="color:var(--chalk);font-size:46px">Websites, athlete apps and highlight videos for youth sports</p>
+    <svg width="912" height="40" viewBox="0 0 912 40"><circle cx="14" cy="20" r="12" fill="none" stroke="#FF6A1F" stroke-width="6"/><path d="M28 20 H880" stroke="#FF6A1F" stroke-width="6"/><path d="M862 -2 L896 20 L862 42" stroke="#FF6A1F" stroke-width="6" fill="none" stroke-linejoin="round"/></svg>
+  </div>
+  <div class="handle" style="bottom:120px">@builtbyblakec</div>
+</section>
+</body></html>
