@@ -48,7 +48,7 @@ Everything is saved in your project on the branch `claude/high-ticket-offer-disc
 - **Hold off on a Google Business Profile.** Google wants businesses that meet customers in person. Details are in `marketing/google-business-profile.md`.
 
 ## Decisions for you
-1. **Mailing address: still open.** Day 1 went out with the address line deleted. Business emails need a real postal address by law (CAN-SPAM). Pick a P.O. box (about $5–$10 a month) or a parent's business address, and put it in every email from Day 2 on.
+1. **Mailing address: decided Dec 9.** It's stored only in the scheduled task (the repo is public, so it isn't written here) and goes on every automated email.
 2. ~~Which payment setup~~ **Decided:** Stripe, PayPal, Venmo and Cash App, all owned by a parent, all paying out to one business account. Set them up with a parent before your first invoice.
 3. **Own domain:** about $10–$20 a year for blakecriscuolo.com or similar. With it, your emails can link to a real site instead of a private Claude page.
 
@@ -56,3 +56,7 @@ Everything is saved in your project on the branch `claude/high-ticket-offer-disc
 - Both sample pages are private until you share them from their page on claude.ai (Share button). Share them before you put the links in emails.
 - No pull request was opened.
 - **Day 1 is sent** (Dec 8, confirmed in Gmail Sent; the mailing-address line was deleted, not filled in). Ask me each morning to turn that day's emails into drafts in BlakeCriscuolo52@gmail.com.
+
+
+## Automation (set up Dec 9)
+A scheduled task sends the outreach emails every weekday at 9:40am Central: replies are checked first, then follow-ups, then 5 new first emails. Once the written list runs out, it finds new programs. It never answers a coach for you; you get a push notification instead. Weekends and Dec 24–Jan 1 are skipped. How it works: `outreach/automation/DAILY-RUN.md`. To stop it, tell Claude "stop the daily emails".
