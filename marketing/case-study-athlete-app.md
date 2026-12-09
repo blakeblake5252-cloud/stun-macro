@@ -2,7 +2,7 @@
 NOTES FOR BLAKE (delete this block before publishing or exporting to PDF)
 
 Before you publish:
-1. Get Cameron's written OK (a DM or email is fine) to use (a) their name and title, (b) their full quote, and (c) screenshots of their app. The app is theirs. If they say no to screenshots, delete the image placeholders and keep the text.
+1. **Done Dec 9: Cameron gave the OK.** Keep a screenshot of the message. (Was: Get Cameron's written OK (a DM or email is fine) to use (a) their name and title, (b) their full quote, and (c) screenshots of their app. The app is theirs. If they say no to screenshots, delete the image placeholders and keep the text.)
 2. Use the quote exactly as written. Don't shorten it unless Cameron approves the shorter version.
 3. The $800 price is left out on purpose. It's a private detail between you and Cameron, and it would anchor programs low next to your $1,500 / $3,500 prices. Keep it out of anything public.
 4. Fill in the [brackets] only with things you know are true. If you don't remember a detail, delete the line instead of guessing.

@@ -87,13 +87,13 @@ You're 16, so most payment services won't let you be the account owner yourself:
 - [ ] Turn on notifications in all four apps so no payment sits unnoticed.
 - [ ] **[CONFIRM] with an accountant:** PayPal, Venmo, Cash App and Stripe can send the account owner a 1099-K for business payments over the federal reporting threshold. Since a parent owns the accounts, ask how to report it so the income isn't counted twice or under the wrong person (see 2.5).
 
-**Paste this "How to pay" block at the bottom of every invoice and proposal** (fill in the handles):
+**Paste this "How to pay" block at the bottom of every invoice and proposal.** Handles from Blake (Dec 9). PayPal still needs the account's email or paypal.me link, because clients can't pay a name. If @BlakeCriscuolo or $BlakeCriscuolo is a personal account, switch it to a business profile/account owned by a parent first (see the Venmo and Cash App rows above).
 
 > **How to pay**
 > - Card or bank transfer: use the "Pay invoice" button on this invoice (Stripe)
-> - PayPal: [paypal.me/YOURLINK]
-> - Venmo: [@YOUR-BUSINESS-PROFILE]
-> - Cash App: [$YOURCASHTAG]
+> - PayPal: [the email address or paypal.me link for your PayPal account]
+> - Venmo: @BlakeCriscuolo
+> - Cash App: $BlakeCriscuolo
 >
 > Please put the invoice number in the payment note.
 
