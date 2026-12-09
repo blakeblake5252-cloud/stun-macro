@@ -52,7 +52,7 @@ How to fill the templates:
 ## 3. First emails: 5 per weekday
 
 1. **Use the written list first:** `outreach/overnight/first-emails.md`, in day order (Day 2, Day 3, ...). Send only numbered emails under the Day sections.
-   - Skip the DMs; list them for Blake to send.
+   - Skip the DMs here; step 3b handles them.
    - Skip everything under "On hold".
    - Skip anyone already in `sent-log.csv`.
    - If a "To" line gives two channels, use only the email address.
@@ -73,6 +73,14 @@ How to fill the templates:
    - Vary the opener and subject so no two emails read like a template.
    - Add each new program to `outreach/tracker.csv` (with source) before sending.
 6. **Limit:** at most 5 first emails a day. Follow-ups and polite "no" replies don't count toward the 5, but never more than 15 sends in one run.
+
+## 3b. Instagram DMs (Blake sends them by hand)
+
+Instagram DMs can't be sent from here: there is no DM tool, and Instagram's rules ban automated messaging. Accounts that use bots get limited or banned. Instead, each run gets them ready:
+- Pick up to 3 programs a day whose only good channel is Instagram (from `first-emails.md` DMs, then new programs found in step 3.5 that have no public email).
+- Write each DM with the same rules as the emails: specific true first line, one idea, free demo, families'-permission wording for kids' media, and "If not, no worries, I won't message again."
+- Put them in `outreach/automation/dms-today.md` (handle, profile link, message), replacing yesterday's, and copy them into the end-of-run report so Blake can paste them from his phone.
+- Log them in the tracker as "DM written". Mark them sent only when Blake says so, and give DM follow-ups the same cadence as email follow-ups.
 
 ## 4. Signature block (every message)
 
