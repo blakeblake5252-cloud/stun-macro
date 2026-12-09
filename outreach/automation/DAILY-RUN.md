@@ -1,0 +1,90 @@
+# Daily outreach run
+
+A scheduled task runs this every weekday morning (Central time) and sends Blake's outreach emails from **BlakeCriscuolo52@gmail.com** through the Gmail connector. Blake asked for it on Dec 9, 2026:
+- send automatically;
+- send the follow-ups;
+- once the written list runs out, find new programs and send to them automatically.
+
+The mailing address lives in the scheduled task's prompt, **not in this repo**. This repo is public, so the address must never be written into any file here.
+
+## 0. Stop conditions (check first)
+
+- **No address:** the task's prompt must give a full mailing address (street, city, state, ZIP). If any part is missing, send nothing. Tell Blake in the session and with a push notification, then stop.
+- **Weekends and holidays:** no sends on Saturday or Sunday, or from Dec 24 through Jan 1. Report "paused for the holidays" and stop.
+- **Gmail connector:** if it isn't connected, or a send fails twice, stop and tell Blake. Do not retry in a loop.
+
+## 1. Read replies first
+
+For every program in `outreach/automation/sent-log.csv`:
+- Look for replies in its Gmail thread (search by thread, and by the program's email domain).
+- Look for bounces from mailer-daemon.
+
+What to do with each:
+- **Coach replied with interest or a question:**
+  - Do **not** answer for Blake.
+  - Mark `reply` = Y in `outreach/tracker.csv` and stop all automatic emails to that program.
+  - Send Blake a push notification right away: who replied, what they said in one line, and the matching template in `outreach/outreach-kit.md` §5–6.
+- **No / not interested / unsubscribe / stop:**
+  - Reply once, politely: "Understood, thanks for letting me know. Best of luck this season." followed by the signature block in §4.
+  - Mark it `do-not-contact` in the tracker and never email them again. The law requires honoring opt-outs within 10 business days; we honor them the same day.
+- **Bounce:**
+  - Mark the tracker and stop.
+  - If `first-emails.md` names a backup channel (Facebook or Instagram DM, contact form), list it for Blake. Never message DMs or forms yourself.
+- **Out-of-office:** ignore it and keep the cadence.
+
+## 2. Follow-ups (same Gmail thread, using the reply tool)
+
+The cadence comes from `outreach/outreach-kit.md` §4 and §8. Count calendar days from the first email; if the due day is a weekend or holiday, send it on the next weekday.
+
+| Message | When |
+|---|---|
+| Follow-up 1 | day 3–4 |
+| Follow-up 2 | day 8–10 |
+| Close the loop | about 7 days after follow-up 2 |
+
+After close-the-loop: mark the program closed and never contact it again.
+
+How to fill the templates:
+- Fill each bracket from that program's first email. `[the specific idea]` is the idea pitched, in a few words. `[season / tryouts / camps]` is whatever is true for the sport this month (see `research/market-and-timing.md`).
+- Greet the same way the first email did ("Hi Lance," or "Hi there,"), not "Hi Coach" unless the first email used it.
+- Sign every follow-up with the signature block in §4.
+
+## 3. First emails: 5 per weekday
+
+1. **Use the written list first:** `outreach/overnight/first-emails.md`, in day order (Day 2, Day 3, ...). Send only numbered emails under the Day sections.
+   - Skip the DMs; list them for Blake to send.
+   - Skip everything under "On hold".
+   - Skip anyone already in `sent-log.csv`.
+   - If a "To" line gives two channels, use only the email address.
+2. **Check before sending.** Do one web search per program using its "Check" line.
+   - If the results show the detail in the first sentence is out of date or wrong, rewrite that sentence as an honest, simpler opener (for example "I came across [Program] in [city] and wanted to reach out."), or cut it.
+   - If the program looks closed or merged away, skip it and log why.
+   - Never add a claim you didn't find in a source.
+3. **Check Gmail Sent** for that address. If Blake already sent it by hand, don't send it again; log it as sent with the date found. Delete any leftover Gmail draft for that program after sending (`delete_draft`).
+4. **Send** with the body exactly as written, except replace the `[MAILING ADDRESS: ...]` line with the address from the task prompt.
+5. **When the written list runs out** (or a day has fewer than 5), top up with new programs:
+   - Youth basketball, football (tackle, flag, 7v7) and soccer within about an hour of Nashville.
+   - Use web search. Skip anything already in `outreach/tracker.csv`, `prospects/*.md` or `sent-log.csv`.
+   - The program must show current activity: a 2026–27 season, tryouts or registration in a search result dated 2026 or later.
+   - The email address must come from the program's own page or official social profile, as quoted in a search result. Never a coach's personal email or phone, never a guessed address. Record the source URL.
+   - Write each email one at a time in the same shape as the written ones. The first line must be specific and true (from the source); then who Blake is; then one idea that fits that program; then the free demo and about 4 days' delivery; then a question with "If not, just let me know and I won't follow up."; then the signature block.
+   - "Only with families' permission" goes on any mention of kids' video or photos.
+   - **Never** imply past sports clients, mention age, quote prices in a first email, or say a site is broken, dated or slow.
+   - Vary the opener and subject so no two emails read like a template.
+   - Add each new program to `outreach/tracker.csv` (with source) before sending.
+6. **Limit:** at most 5 first emails a day. Follow-ups and polite "no" replies don't count toward the 5, but never more than 15 sends in one run.
+
+## 4. Signature block (every message)
+
+```
+Blake Criscuolo
+BlakeCriscuolo52@gmail.com
+<mailing address from the task prompt>
+```
+
+## 5. Log, commit, report
+
+- `outreach/automation/sent-log.csv`: one row per sent message (date, program, to, type, thread_id, message_id, note).
+- `outreach/tracker.csv`: update the date columns, `reply` and `outcome`.
+- Commit and push to `claude/high-ticket-offer-discovery-cd9i9c`. Never open a pull request. Never write the mailing address into any file.
+- Finish with a short report to Blake: what was sent, replies, bounces, DMs for him to send, anything skipped and why. Use a push notification only for replies, bounces or a stopped run.
