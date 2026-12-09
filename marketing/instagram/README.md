@@ -1,3 +1,5 @@
+**Live account (Dec 9, 2026): @builtbyblakec.** Name and profile picture are set. The bio still showed an old real-estate pitch, so swap it for the one below. First 3 posts: not up yet (update this line when they are).
+
 # Instagram profile
 
 **Username:** `@blakecriscuolo` (backups: `@blakecriscuolo.studio`, `@builtbyblakec`)

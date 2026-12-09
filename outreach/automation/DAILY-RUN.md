@@ -99,6 +99,8 @@ BlakeCriscuolo52@gmail.com
 <mailing address from the task prompt>
 ```
 
+Instagram is @builtbyblakec. Once `marketing/instagram/README.md` says the first 3 posts are up, add a line `Instagram: @builtbyblakec` under the email in this signature. Until then, leave it out, because an empty profile hurts more than it helps.
+
 ## 5. Log, commit, report
 
 - `outreach/automation/sent-log.csv`: one row per sent message (date, program, to, type, thread_id, message_id, note).
