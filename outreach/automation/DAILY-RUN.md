@@ -82,7 +82,7 @@ How to fill the templates:
    - Add each new program to `outreach/tracker.csv` (with source) before sending.
 6. **Limit:** Blake chose **15 first emails a weekday** (Dec 9; his Gmail account is over 2 years old). Safety rules still apply:
    - If the bounce rate goes over 5%, or Gmail shows any warning or sending limit, drop back to 5 a day and tell Blake.
-   - **Current limit (Dec 10): 5 a day.** Hard bounces are 2 of 30 first emails (First Shot, RCE), plus One Goal stuck on delay, so the rate is over 5%. Stay at 5 a day until Blake says otherwise. Since both bounces were addresses taken from search snippets of third-party listings, prefer addresses shown on the program's own site.
+   - **Blake's override (Dec 10): keep 15 a day** even though hard bounces were 2 of 30 (First Shot, RCE). Still drop to 5 and tell Blake if Gmail shows any warning or sending limit, or if bounces pass 10% of all first emails. Prefer addresses shown on the program's own site; both bounces came from search snippets of third-party listings.
    - If 3 or more coaches are waiting on demos at once, hold new first emails (keep sending follow-ups) until Blake has caught up, and tell him.
    - Follow-ups and polite "no" replies don't count toward the limit, but never send more than 40 messages in one run. Pause a few seconds between sends.
 
