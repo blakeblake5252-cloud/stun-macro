@@ -9,6 +9,8 @@ The mailing address lives in the scheduled task's prompt, **not in this repo**. 
 
 ## 0. Stop conditions (check first)
 
+- **Already ran today:** if `sent-log.csv` already has first emails dated today (for example Blake asked for an early run), those count toward today's limit. Send only the rest, and never send the same program twice.
+
 - **No address:** the task's prompt must give a full mailing address (street, city, state, ZIP). If any part is missing, send nothing. Tell Blake in the session and with a push notification, then stop.
 - **Weekends and holidays:** no sends on Saturday or Sunday, or from Dec 24 through Jan 1. Report "paused for the holidays" and stop.
 - **Gmail connector:** if it isn't connected, or a send fails twice, stop and tell Blake. Do not retry in a loop.
