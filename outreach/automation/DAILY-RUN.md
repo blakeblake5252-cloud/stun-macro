@@ -20,6 +20,7 @@ The mailing address lives in the scheduled task's prompt, **not in this repo**. 
 For every program in `outreach/automation/sent-log.csv`:
 - Look for replies in its Gmail thread (search by thread, and by the program's email domain).
 - Look for bounces from mailer-daemon.
+- **Use `in:inbox after:<last run date>` for the sweep, never `-in:sent`.** On Dec 16 the query `after:2026/12/15 -in:sent -from:me` hid a "no" from Kings Hammer because the thread also held sent messages, so a follow-up went out after a no. Then, before sending any follow-up, read that thread (get_thread) and skip it if anyone other than Blake has written in it.
 
 What to do with each:
 - **Coach replied with interest or a question:**
