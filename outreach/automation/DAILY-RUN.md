@@ -26,6 +26,8 @@ What to do with each:
 - **Coach replied with interest or a question:**
   - Do **not** answer for Blake.
   - Mark `reply` = Y in `outreach/tracker.csv` and stop all automatic emails to that program.
+  - **If the coach asks for a demo or sample** (Blake's rule, Dec 28): build it, then show Blake the finished product. Once he approves the product, send it to that coach right away with a short email in his voice. Don't ask a second time for the wording, the file size or the send itself. Nothing goes to a coach before he has approved the product.
+  - Attachments sent through the Gmail connector must be under about 7.5 MB. Use `replyToMessageId`, not `replyThreadId`, when attaching a file.
   - Send Blake a push notification right away: who replied, what they said in one line, and the matching template in `outreach/outreach-kit.md` §5–6.
 - **No / not interested / unsubscribe / stop:**
   - Reply once, politely: "Understood, thanks for letting me know. Best of luck this season." followed by the signature block in §4.
